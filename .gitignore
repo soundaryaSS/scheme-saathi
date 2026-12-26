@@ -1,0 +1,12 @@
+.env
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+data/qdrant/
+data/app.db
+data/processed/
+data/raw/myscheme_pdfs/
+evals/__pycache__/
+web/node_modules/
+evals/results.jsoncode 

@@ -1,0 +1,23 @@
+name: evals
+
+on:
+  push:
+  pull_request:
+
+jobs:
+  test-and-eval:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install -r requirements.txt
+      - run: pytest -q
+
+      # Retrieval regression check: rebuilds the index from data/raw and runs
+      # recall@5 on the golden questions set.
+      - name: Build index from raw documents
+        run: python -m src.ingest
+      - name: Run retrieval eval
+        run: python -m src.eval --questions evals/questions.jsonl --out evals/results.json

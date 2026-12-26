@@ -1,0 +1,4785 @@
+{
+  "timestamp": "2026-12-26 14:32:33",
+  "questions_file": "C:\\Users\\soundarya\\scheme-saathi\\evals\\questions.jsonl",
+  "top_k": 5,
+  "retrieval": [
+    {
+      "mode": "dense",
+      "k": 5,
+      "answerable": 48,
+      "hits_found": 37,
+      "recall_at_k": 0.7708,
+      "rows": [
+        {
+          "question": "Whether the benefits of the scheme are admissible to only Small & Marginal Farmers' (SMF) families?",
+          "matched": true,
+          "retrieved": [
+            {
+              "title": "pm kisan  1 scheme guidelines",
+              "page": 2,
+              "source": "myscheme_pdfs/pm-kisan__1_scheme_guidelines.pdf"
+            },
+            {
+              "title": "nfsmcss",
+              "page": 1,
+              "source": "myscheme/nfsmcss.md"
+            },
+            {
+              "title": "pm kisan",
+              "page": 1,
+              "source": "myscheme/pm-kisan.md"
+            },
+            {
+              "title": "pm kisan",
+              "page": 1,
+              "source": "myscheme/pm-kisan.md"
+            },
+            {
+              "title": "nfsmcss  1 guidelines",
+              "page": 40,
+              "source": "myscheme_pdfs/nfsmcss__1_guidelines.pdf"
+            }
+          ]
+        },
+        {
+          "question": "Will any individual or farmer family owning more than 2 hectare of cultivable land get any benefit under the scheme?",
+          "matched": true,
+          "retrieved": [
+            {
+              "title": "pm kisan",
+              "page": 1,
+              "source": "myscheme/pm-kisan.md"
+            },
+            {
+              "title": "pm kisan  1 scheme guidelines",
+              "page": 4,
+              "source": "myscheme_pdfs/pm-kisan__1_scheme_guidelines.pdf"
+            },
+            {
+              "title": "pm kisan",
+              "page": 1,
+              "source": "myscheme/pm-kisan.md"
+            },
+            {
+              "title": "pm kisan  1 scheme guidelines",
+              "page": 3,
+              "source": "myscheme_pdfs/pm-kisan__1_scheme_guidelines.pdf"
+            },
+            {
+              "title": "pmsy",
+              "page": 1,
+              "source": "myscheme/pmsy.md"
+            }
+          ]
+        },
+        {
+          "question": "What is the validity period of the Kisan Credit Card?",
+          "matched": true,
+          "retrieved": [
+            {
+              "title": "kcc",
+              "page": 1,
+              "source": "myscheme/kcc.md"
+            },
+            {
+              "title": "kcc",
+              "page": 1,
+              "source": "myscheme/kcc.md"
+            },
+            {
+              "title": "kcc",
+              "page": 1,
+              "source": "myscheme/kcc.md"
+            },
+            {
+              "title": "kcc",
+              "page": 1,
+              "source": "myscheme/kcc.md"
+            },
+            {
+              "title": "kcc",
+              "page": 1,
+              "source": "myscheme/kcc.md"
+            }
+          ]
+        },
+        {
+          "question": "What is the age requirement in order to apply for a Kisan Credit Card ?",
+          "matched": true,
+          "retrieved": [
+            {
+              "title": "kcc",
+              "page": 1,
+              "source": "myscheme/kcc.md"
+            },
+            {
+              "title": "kcc",
+              "page": 1,
+              "source": "myscheme/kcc.md"
+            },
+            {
+              "title": "kcc",
+              "page": 1,
+              "source": "myscheme/kcc.md"
+            },
+            {
+              "title": "kvyoj",
+              "page": 1,
+              "source": "myscheme/kvyoj.md"
+            },
+            {
+              "title": "kcc",
+              "page": 1,
+              "source": "myscheme/kcc.md"
+            }
+          ]
+        },
+        {
+          "question": "Is the entire mission implemented as Centrally Sponsored Scheme (CSS)?",
+          "matched": true,
+          "retrieved": [
+            {
+              "title": "pmay u  1 guidelines",
+              "page": 87,
+              "source": "myscheme_pdfs/pmay-u__1_guidelines.pdf"
+            },
+            {
+              "title": "pmay u  1 guidelines",
+              "page": 57,
+              "source": "myscheme_pdfs/pmay-u__1_guidelines.pdf"
+            },
+            {
+              "title": "nfsmcss  2 amendment",
+              "page": 12,
+              "source": "myscheme_pdfs/nfsmcss__2_amendment.pdf"
+            },
+            {
+              "title": "pmay u  1 guidelines",
+              "page": 23,
+              "source": "myscheme_pdfs/pmay-u__1_guidelines.pdf"
+            },
+            {
+              "title": "pmay u  1 guidelines",
+              "page": 56,
+              "source": "myscheme_pdfs/pmay-u__1_guidelines.pdf"
+            }
+          ]
+        },
+        {
+          "question": "I need to know the technical specifications, construction standards of the houses/slums that will be built under this scheme?",
+          "matched": true,
+          "retrieved": [
+            {
+              "title": "pmay u",
+              "page": 1,
+              "source": "myscheme/pmay-u.md"
+            },
+            {
+              "title": "pmay u  1 guidelines",
+              "page": 21,
+              "source": "myscheme_pdfs/pmay-u__1_guidelines.pdf"
+            },
+            {
+              "title": "pmay u  1 guidelines",
+              "page": 78,
+              "source": "myscheme_pdfs/pmay-u__1_guidelines.pdf"
+            },
+            {
+              "title": "pmay u  1 guidelines",
+              "page": 11,
+              "source": "myscheme_pdfs/pmay-u__1_guidelines.pdf"
+            },
+            {
+              "title": "pmay u  1 guidelines",
+              "page": 21,
+              "source": "myscheme_pdfs/pmay-u__1_guidelines.pdf"
+            }
+          ]
+        },
+        {
+          "question": "What assistance in convergence with MGNREGA is provided under PMAY-G?",
+          "matched": true,
+          "retrieved": [
+            {
+              "title": "pmay g  2 guidelines english",
+              "page": 137,
+              "source": "myscheme_pdfs/pmay-g__2_guidelines_english.pdf"
+            },
+            {
+              "title": "pmay g",
+              "page": 1,
+              "source": "myscheme/pmay-g.md"
+            },
+            {
+              "title": "pmay g  2 guidelines english",
+              "page": 52,
+              "source": "myscheme_pdfs/pmay-g__2_guidelines_english.pdf"
+            },
+            {
+              "title": "pmay g  2 guidelines english",
+              "page": 111,
+              "source": "myscheme_pdfs/pmay-g__2_guidelines_english.pdf"
+            },
+            {
+              "title": "pmay g  2 guidelines english",
+              "page": 1,
+              "source": "myscheme_pdfs/pmay-g__2_guidelines_english.pdf"
+            }
+          ]
+        },
+        {
+          "question": "What assistance in convergence with SBM-G is provided under PMAY-G?",
+          "matched": true,
+          "retrieved": [
+            {
+              "title": "pmay g  2 guidelines english",
+              "page": 52,
+              "source": "myscheme_pdfs/pmay-g__2_guidelines_english.pdf"
+            },
+            {
+              "title": "pmay g  2 guidelines english",
+              "page": 111,
+              "source": "myscheme_pdfs/pmay-g__2_guidelines_english.pdf"
+            },
+            {
+              "title": "pmay g  2 guidelines english",
+              "page": 137,
+              "source": "myscheme_pdfs/pmay-g__2_guidelines_english.pdf"
+            },
+            {
+              "title": "pmay g  2 guidelines english",
+              "page": 8,
+              "source": "myscheme_pdfs/pmay-g__2_guidelines_english.pdf"
+            },
+            {
+              "title": "pmay g",
+              "page": 1,
+              "source": "myscheme/pmay-g.md"
+            }
+          ]
+        },
+        {
+          "question": "Is There Any Provision For Reimbursement of Hospitalization expenses following accident Resulting In Death Or Disablement?",
+          "matched": true,
+          "retrieved": [
+            {
+              "title": "pmsby  1 scheme guidelines",
+              "page": 3,
+              "source": "myscheme_pdfs/pmsby__1_scheme_guidelines.pdf"
+            },
+            {
+              "title": "pmsby",
+              "page": 1,
+              "source": "myscheme/pmsby.md"
+            },
+            {
+              "title": "pmay g  2 guidelines english",
+              "page": 120,
+              "source": "myscheme_pdfs/pmay-g__2_guidelines_english.pdf"
+            },
+            {
+              "title": "lws h  1 guidelines",
+              "page": 1,
+              "source": "myscheme_pdfs/lws-h__1_guidelines.pdf"
+            },
+            {
+              "title": "pmsby",
+              "page": 1,
+              "source": "myscheme/pmsby.md"
+            }
+          ]
+        },
+        {
+          "question": "Who Can Claim Insurance Benefit In Case Of Death Of The Bank Account Holder Who Gave The Enrolment Form?",
+          "matched": true,
+          "retrieved": [
+            {
+              "title": "pmsby",
+              "page": 1,
+              "source": "myscheme/pmsby.md"
+            },
+            {
+              "title": "pmsby  1 scheme guidelines",
+              "page": 3,
+              "source": "myscheme_pdfs/pmsby__1_scheme_guidelines.pdf"
+            },
+            {
+              "title": "mi hma nhdp  1 national handloom development programme nhdp",
+              "page": 53,
+              "source": "myscheme_pdfs/mi-hma-nhdp__1_national_handloom_development_programme_nhdp.pdf"
+            },
+            {
+              "title": "pmsby  1 scheme guidelines",
+              "page": 2,
+              "source": "myscheme_pdfs/pmsby__1_scheme_guidelines.pdf"
+            },
+            {
+              "title": "mi hma nhdp  1 national handloom development programme nhdp",
+              "page": 54,
+              "source": "myscheme_pdfs/mi-hma-nhdp__1_national_handloom_development_programme_nhdp.pdf"
+            }
+          ]
+        },
+        {
+          "question": "What is the nature and size of the loan under the Stand-Up India Scheme?",
+          "matched": true,
+          "retrieved": [
+            {
+              "title": "sui",
+              "page": 1,
+              "source": "myscheme/sui.md"
+            },
+            {
+              "title": "sui",
+              "page": 1,
+              "source": "myscheme/sui.md"
+            },
+            {
+              "title": "dacssiselosobcebc",
+              "page": 1,
+              "source": "myscheme/dacssiselosobcebc.md"
+            },
+            {
+              "title": "gbs",
+              "page": 1,
+              "source": "myscheme/gbs.md"
+            },
+            {
+              "title": "sui",
+              "page": 1,
+              "source": "myscheme/sui.md"
+            }
+          ]
+        },
+        {
+          "question": "How much will be the interest rate for the loan?",
+          "matched": false,
+          "retrieved": [
+            {
+              "title": "dacssiselosobcebc",
+              "page": 1,
+              "source": "myscheme/dacssiselosobcebc.md"
+            },
+            {
+              "title": "dacssiselosobcebc",
+              "page": 1,
+              "source": "myscheme/dacssiselosobcebc.md"
+            },
+            {
+              "title": "mfs nmdfc",
+              "page": 1,
+              "source": "myscheme/mfs-nmdfc.md"
+            },
+            {
+              "title": "mi hma nhdp  1 national handloom development programme nhdp",
+              "page": 47,
+              "source": "myscheme_pdfs/mi-hma-nhdp__1_national_handloom_development_programme_nhdp.pdf"
+            },
+            {
+              "title": "pmay u  1 guidelines",
+              "page": 38,
+              "source": "myscheme_pdfs/pmay-u__1_guidelines.pdf"
+            }
+          ]
+        },
+        {
+          "question": "What happens if I wish to open a store right next to a large private hospital with over one hundred beds, considering there is usually a strict distance rule?",
+          "matched": true,
+          "retrieved": [
+            {
+              "title": "pmbjp",
+              "page": 1,
+              "source": "myscheme/pmbjp.md"
+            },
+            {
+              "title": "pmbjp",
+              "page": 1,
+              "source": "myscheme/pmbjp.md"
+            },
+            {
+              "title": "pmbjp  1 guidelines",
+              "page": 4,
+              "source": "myscheme_pdfs/pmbjp__1_guidelines.pdf"
+            },
+            {
+              "title": "pmbjp  1 guidelines",
+              "page": 5,
+              "source": "myscheme_pdfs/pmbjp__1_guidelines.pdf"
+            },
+            {
+              "title": "pmbjp",
+              "page": 1,
+              "source": "myscheme/pmbjp.md"
+            }
+          ]
+        },
+        {
+          "question": "I am looking to lease a commercial property to set up my retail pharmacy business, but I need to know the exact minimum physical dimensions legally required to be eligible.",
+          "matched": true,
+          "retrieved": [
+            {
+              "title": "pmbjp",
+              "page": 1,
+              "source": "myscheme/pmbjp.md"
+            },
+            {
+              "title": "pmbjp",
+              "page": 1,
+              "source": "myscheme/pmbjp.md"
+            },
+            {
+              "title": "pmbjp",
+              "page": 1,
+              "source": "myscheme/pmbjp.md"
+            },
+            {
+              "title": "pmbjp",
+              "page": 1,
+              "source": "myscheme/pmbjp.md"
+            },
+            {
+              "title": "mda fert",
+              "page": 1,
+              "source": "myscheme/mda-fert.md"
+            }
+          ]
+        },
+        {
+          "question": "What is IFA Supplementation?",
+          "matched": true,
+          "retrieved": [
+            {
+              "title": "sag",
+              "page": 1,
+              "source": "myscheme/sag.md"
+            },
+            {
+              "title": "sag  1 guidelines",
+              "page": 15,
+              "source": "myscheme_pdfs/sag__1_guidelines.pdf"
+            },
+            {
+              "title": "sag  1 guidelines",
+              "page": 41,
+              "source": "myscheme_pdfs/sag__1_guidelines.pdf"
+            },
+            {
+              "title": "sag  1 guidelines",
+              "page": 3,
+              "source": "myscheme_pdfs/sag__1_guidelines.pdf"
+            },
+            {
+              "title": "sag  1 guidelines",
+              "page": 28,
+              "source": "myscheme_pdfs/sag__1_guidelines.pdf"
+            }
+          ]
+        },
+        {
+          "question": "When is the general health check-up for adolescent girls organized?",
+          "matched": true,
+          "retrieved": [
+            {
+              "title": "sag",
+              "page": 1,
+              "source": "myscheme/sag.md"
+            },
+            {
+              "title": "sag  1 guidelines",
+              "page": 71,
+              "source": "myscheme_pdfs/sag__1_guidelines.pdf"
+            },
+            {
+              "title": "sag",
+              "page": 1,
+              "source": "myscheme/sag.md"
+            },
+            {
+              "title": "sag  1 guidelines",
+              "page": 39,
+              "source": "myscheme_pdfs/sag__1_guidelines.pdf"
+            },
+            {
+              "title": "sag",
+              "page": 1,
+              "source": "myscheme/sag.md"
+            }
+          ]
+        },
+        {
+          "question": "What is the main objective of the Pre-Matric Scholarship for OBCs?",
+          "matched": true,
+          "retrieved": [
+            {
+              "title": "csspremsobcsi",
+              "page": 1,
+              "source": "myscheme/csspremsobcsi.md"
+            },
+            {
+              "title": "csspremsobcsi  1 guidelines",
+              "page": 2,
+              "source": "myscheme_pdfs/csspremsobcsi__1_guidelines.pdf"
+            },
+            {
+              "title": "csspremsobcsi  1 guidelines",
+              "page": 1,
+              "source": "myscheme_pdfs/csspremsobcsi__1_guidelines.pdf"
+            },
+            {
+              "title": "csspremsobcsi",
+              "page": 1,
+              "source": "myscheme/csspremsobcsi.md"
+            },
+            {
+              "title": "csspremsobcsi  1 guidelines",
+              "page": 2,
+              "source": "myscheme_pdfs/csspremsobcsi__1_guidelines.pdf"
+            }
+          ]
+        },
+        {
+          "question": "How is the income of the parents or guardians calculated for scholarship eligibility?",
+          "matched": true,
+          "retrieved": [
+            {
+              "title": "post st  1 guidelines",
+              "page": 5,
+              "source": "myscheme_pdfs/post-st__1_guidelines.pdf"
+            },
+            {
+              "title": "csspremsobcsi  1 guidelines",
+              "page": 3,
+              "source": "myscheme_pdfs/csspremsobcsi__1_guidelines.pdf"
+            },
+            {
+              "title": "post st",
+              "page": 1,
+              "source": "myscheme/post-st.md"
+            },
+            {
+              "title": "post st  1 guidelines",
+              "page": 4,
+              "source": "myscheme_pdfs/post-st__1_guidelines.pdf"
+            },
+            {
+              "title": "csspremsobcsi  1 guidelines",
+              "page": 2,
+              "source": "myscheme_pdfs/csspremsobcsi__1_guidelines.pdf"
+            }
+          ]
+        },
+        {
+          "question": "By When Shall The Scholarship Become Payable?",
+          "matched": true,
+          "retrieved": [
+            {
+              "title": "post st  1 guidelines",
+              "page": 11,
+              "source": "myscheme_pdfs/post-st__1_guidelines.pdf"
+            },
+            {
+              "title": "csspremsobcsi",
+              "page": 1,
+              "source": "myscheme/csspremsobcsi.md"
+            },
+            {
+              "title": "csspremsobcsi",
+              "page": 1,
+              "source": "myscheme/csspremsobcsi.md"
+            },
+            {
+              "title": "post st",
+              "page": 1,
+              "source": "myscheme/post-st.md"
+            },
+            {
+              "title": "post st",
+              "page": 1,
+              "source": "myscheme/post-st.md"
+            }
+          ]
+        },
+        {
+          "question": "Is There A Validity To The Scheme Benefits?",
+          "matched": false,
+          "retrieved": [
+            {
+              "title": "dacssiselosobcebc",
+              "page": 1,
+              "source": "myscheme/dacssiselosobcebc.md"
+            },
+            {
+              "title": "pmay g  2 guidelines english",
+              "page": 100,
+              "source": "myscheme_pdfs/pmay-g__2_guidelines_english.pdf"
+            },
+            {
+              "title": "pmay g  2 guidelines english",
+              "page": 102,
+              "source": "myscheme_pdfs/pmay-g__2_guidelines_english.pdf"
+            },
+            {
+              "title": "dsctawa  1 guidelines and application form",
+              "page": 3,
+              "source": "myscheme_pdfs/dsctawa__1_guidelines_and_application_form.pdf"
+            },
+            {
+              "title": "nfsmcss",
+              "page": 1,
+              "source": "myscheme/nfsmcss.md"
+            }
+          ]
+        },
+        {
+          "question": "Whether The Candidate Has To Select \u201cScholarship\u201d Or \u201cIncentive\u201d In The Type Of Scholarship For Applying Under The Scheme?",
+          "matched": true,
+          "retrieved": [
+            {
+              "title": "pg igssgc  2 faqs",
+              "page": 1,
+              "source": "myscheme_pdfs/pg-igssgc__2_faqs.pdf"
+            },
+            {
+              "title": "pg igssgc",
+              "page": 1,
+              "source": "myscheme/pg-igssgc.md"
+            },
+            {
+              "title": "post st  1 guidelines",
+              "page": 4,
+              "source": "myscheme_pdfs/post-st__1_guidelines.pdf"
+            },
+            {
+              "title": "post st  1 guidelines",
+              "page": 12,
+              "source": "myscheme_pdfs/post-st__1_guidelines.pdf"
+            },
+            {
+              "title": "post st  1 guidelines",
+              "page": 13,
+              "source": "myscheme_pdfs/post-st__1_guidelines.pdf"
+            }
+          ]
+        },
+        {
+          "question": "Whether A Girl Child With A Brother In The Family Is Eligible To Be Considered Under The Scheme For Award Of Scholarship?",
+          "matched": true,
+          "retrieved": [
+            {
+              "title": "pg igssgc  2 faqs",
+              "page": 1,
+              "source": "myscheme_pdfs/pg-igssgc__2_faqs.pdf"
+            },
+            {
+              "title": "post st  1 guidelines",
+              "page": 4,
+              "source": "myscheme_pdfs/post-st__1_guidelines.pdf"
+            },
+            {
+              "title": "pg igssgc  1 guidelines",
+              "page": 2,
+              "source": "myscheme_pdfs/pg-igssgc__1_guidelines.pdf"
+            },
+            {
+              "title": "pg igssgc",
+              "page": 1,
+              "source": "myscheme/pg-igssgc.md"
+            },
+            {
+              "title": "post st",
+              "page": 1,
+              "source": "myscheme/post-st.md"
+            }
+          ]
+        },
+        {
+          "question": "If my habitation is seeking the installation and operation of a new Anganwadi Centre facility, what is the modified minimum population requirement for its establishment?",
+          "matched": true,
+          "retrieved": [
+            {
+              "title": "pm janman",
+              "page": 1,
+              "source": "myscheme/pm-janman.md"
+            },
+            {
+              "title": "sag  1 guidelines",
+              "page": 32,
+              "source": "myscheme_pdfs/sag__1_guidelines.pdf"
+            },
+            {
+              "title": "pm janman",
+              "page": 1,
+              "source": "myscheme/pm-janman.md"
+            },
+            {
+              "title": "sag  1 guidelines",
+              "page": 32,
+              "source": "myscheme_pdfs/sag__1_guidelines.pdf"
+            },
+            {
+              "title": "dsctawa",
+              "page": 1,
+              "source": "myscheme/dsctawa.md"
+            }
+          ]
+        },
+        {
+          "question": "What is the core characteristic I must possess to be considered a target beneficiary for all the infrastructure and welfare improvements offered by this major mission?",
+          "matched": true,
+          "retrieved": [
+            {
+              "title": "pmay u  1 guidelines",
+              "page": 77,
+              "source": "myscheme_pdfs/pmay-u__1_guidelines.pdf"
+            },
+            {
+              "title": "pm janman",
+              "page": 1,
+              "source": "myscheme/pm-janman.md"
+            },
+            {
+              "title": "pmay u  1 guidelines",
+              "page": 23,
+              "source": "myscheme_pdfs/pmay-u__1_guidelines.pdf"
+            },
+            {
+              "title": "nfsmcss  2 amendment",
+              "page": 29,
+              "source": "myscheme_pdfs/nfsmcss__2_amendment.pdf"
+            },
+            {
+              "title": "pmay u  1 guidelines",
+              "page": 87,
+              "source": "myscheme_pdfs/pmay-u__1_guidelines.pdf"
+            }
+          ]
+        },
+        {
+          "question": "What are the components supported under the scheme?",
+          "matched": false,
+          "retrieved": [
+            {
+              "title": "mi hma nhdp  1 national handloom development programme nhdp",
+              "page": 3,
+              "source": "myscheme_pdfs/mi-hma-nhdp__1_national_handloom_development_programme_nhdp.pdf"
+            },
+            {
+              "title": "kvyoj  1 guidelines page no 28",
+              "page": 35,
+              "source": "myscheme_pdfs/kvyoj__1_guidelines_page_no_28.pdf"
+            },
+            {
+              "title": "nfsmcss",
+              "page": 1,
+              "source": "myscheme/nfsmcss.md"
+            },
+            {
+              "title": "pmay u  1 guidelines",
+              "page": 86,
+              "source": "myscheme_pdfs/pmay-u__1_guidelines.pdf"
+            },
+            {
+              "title": "hepsn  1 guideline",
+              "page": 3,
+              "source": "myscheme_pdfs/hepsn__1_guideline.pdf"
+            }
+          ]
+        },
+        {
+          "question": "What are the skills taught under the scheme?",
+          "matched": true,
+          "retrieved": [
+            {
+              "title": "pm vikas",
+              "page": 1,
+              "source": "myscheme/pm-vikas.md"
+            },
+            {
+              "title": "mi hma nhdp  1 national handloom development programme nhdp",
+              "page": 3,
+              "source": "myscheme_pdfs/mi-hma-nhdp__1_national_handloom_development_programme_nhdp.pdf"
+            },
+            {
+              "title": "sag  1 guidelines",
+              "page": 75,
+              "source": "myscheme_pdfs/sag__1_guidelines.pdf"
+            },
+            {
+              "title": "sag  1 guidelines",
+              "page": 60,
+              "source": "myscheme_pdfs/sag__1_guidelines.pdf"
+            },
+            {
+              "title": "pmay g  2 guidelines english",
+              "page": 41,
+              "source": "myscheme_pdfs/pmay-g__2_guidelines_english.pdf"
+            }
+          ]
+        },
+        {
+          "question": "What is PM POSHAN Scheme?",
+          "matched": true,
+          "retrieved": [
+            {
+              "title": "pm poshan",
+              "page": 1,
+              "source": "myscheme/pm-poshan.md"
+            },
+            {
+              "title": "sag  1 guidelines",
+              "page": 52,
+              "source": "myscheme_pdfs/sag__1_guidelines.pdf"
+            },
+            {
+              "title": "sag  1 guidelines",
+              "page": 8,
+              "source": "myscheme_pdfs/sag__1_guidelines.pdf"
+            },
+            {
+              "title": "sag  1 guidelines",
+              "page": 8,
+              "source": "myscheme_pdfs/sag__1_guidelines.pdf"
+            },
+            {
+              "title": "sag  1 guidelines",
+              "page": 17,
+              "source": "myscheme_pdfs/sag__1_guidelines.pdf"
+            }
+          ]
+        },
+        {
+          "question": "Who is eligible to benefit from PM POSHAN?",
+          "matched": true,
+          "retrieved": [
+            {
+              "title": "pm poshan",
+              "page": 1,
+              "source": "myscheme/pm-poshan.md"
+            },
+            {
+              "title": "sag  1 guidelines",
+              "page": 52,
+              "source": "myscheme_pdfs/sag__1_guidelines.pdf"
+            },
+            {
+              "title": "pm kisan",
+              "page": 1,
+              "source": "myscheme/pm-kisan.md"
+            },
+            {
+              "title": "pm vikas  1 guidelines",
+              "page": 15,
+              "source": "myscheme_pdfs/pm-vikas__1_guidelines.pdf"
+            },
+            {
+              "title": "mi hma nhdp  1 national handloom development programme nhdp",
+              "page": 54,
+              "source": "myscheme_pdfs/mi-hma-nhdp__1_national_handloom_development_programme_nhdp.pdf"
+            }
+          ]
+        },
+        {
+          "question": "Is there any age criteria for availing scheme benefits?",
+          "matched": false,
+          "retrieved": [
+            {
+              "title": "kvyoj",
+              "page": 1,
+              "source": "myscheme/kvyoj.md"
+            },
+            {
+              "title": "sag",
+              "page": 1,
+              "source": "myscheme/sag.md"
+            },
+            {
+              "title": "pm kisan",
+              "page": 1,
+              "source": "myscheme/pm-kisan.md"
+            },
+            {
+              "title": "pg igssgc  2 faqs",
+              "page": 1,
+              "source": "myscheme_pdfs/pg-igssgc__2_faqs.pdf"
+            },
+            {
+              "title": "pm vikas",
+              "page": 1,
+              "source": "myscheme/pm-vikas.md"
+            }
+          ]
+        },
+        {
+          "question": "Is there a preference for certain gender /caste of farmers?",
+          "matched": true,
+          "retrieved": [
+            {
+              "title": "hsfepqiisaradocscrnpkaos",
+              "page": 1,
+              "source": "myscheme/hsfepqiisaradocscrnpkaos.md"
+            },
+            {
+              "title": "pm kisan",
+              "page": 1,
+              "source": "myscheme/pm-kisan.md"
+            },
+            {
+              "title": "rkvp",
+              "page": 1,
+              "source": "myscheme/rkvp.md"
+            },
+            {
+              "title": "nfsmcss",
+              "page": 1,
+              "source": "myscheme/nfsmcss.md"
+            },
+            {
+              "title": "nfsmcss",
+              "page": 1,
+              "source": "myscheme/nfsmcss.md"
+            }
+          ]
+        },
+        {
+          "question": "What is the \"RKVY Soil Health and Fertility - Soil Health Card Scheme\"?",
+          "matched": true,
+          "retrieved": [
+            {
+              "title": "rkvyshfshc",
+              "page": 1,
+              "source": "myscheme/rkvyshfshc.md"
+            },
+            {
+              "title": "rkvyshfshc",
+              "page": 1,
+              "source": "myscheme/rkvyshfshc.md"
+            },
+            {
+              "title": "rkvyshfshc",
+              "page": 1,
+              "source": "myscheme/rkvyshfshc.md"
+            },
+            {
+              "title": "nfsmcss  2 amendment",
+              "page": 17,
+              "source": "myscheme_pdfs/nfsmcss__2_amendment.pdf"
+            },
+            {
+              "title": "hsfepqiisaradocscrnpkaos",
+              "page": 1,
+              "source": "myscheme/hsfepqiisaradocscrnpkaos.md"
+            }
+          ]
+        },
+        {
+          "question": "Which ministry implements this scheme?",
+          "matched": false,
+          "retrieved": [
+            {
+              "title": "nfsmcss  1 guidelines",
+              "page": 183,
+              "source": "myscheme_pdfs/nfsmcss__1_guidelines.pdf"
+            },
+            {
+              "title": "pmay u  1 guidelines",
+              "page": 10,
+              "source": "myscheme_pdfs/pmay-u__1_guidelines.pdf"
+            },
+            {
+              "title": "pmay u  1 guidelines",
+              "page": 56,
+              "source": "myscheme_pdfs/pmay-u__1_guidelines.pdf"
+            },
+            {
+              "title": "pmay u  1 guidelines",
+              "page": 36,
+              "source": "myscheme_pdfs/pmay-u__1_guidelines.pdf"
+            },
+            {
+              "title": "pmay u  1 guidelines",
+              "page": 44,
+              "source": "myscheme_pdfs/pmay-u__1_guidelines.pdf"
+            }
+          ]
+        },
+        {
+          "question": "What is SVAMITVA and what does it stand for?",
+          "matched": true,
+          "retrieved": [
+            {
+              "title": "pmsy",
+              "page": 1,
+              "source": "myscheme/pmsy.md"
+            },
+            {
+              "title": "pmsy  1 booklet",
+              "page": 12,
+              "source": "myscheme_pdfs/pmsy__1_booklet.pdf"
+            },
+            {
+              "title": "pmsy",
+              "page": 1,
+              "source": "myscheme/pmsy.md"
+            },
+            {
+              "title": "pmsy",
+              "page": 1,
+              "source": "myscheme/pmsy.md"
+            },
+            {
+              "title": "pmsy  1 booklet",
+              "page": 17,
+              "source": "myscheme_pdfs/pmsy__1_booklet.pdf"
+            }
+          ]
+        },
+        {
+          "question": "When was the Pilot Phase of the SVAMITVA scheme launched?",
+          "matched": true,
+          "retrieved": [
+            {
+              "title": "pmsy  1 booklet",
+              "page": 2,
+              "source": "myscheme_pdfs/pmsy__1_booklet.pdf"
+            },
+            {
+              "title": "pmsy",
+              "page": 1,
+              "source": "myscheme/pmsy.md"
+            },
+            {
+              "title": "pmsy",
+              "page": 1,
+              "source": "myscheme/pmsy.md"
+            },
+            {
+              "title": "pmsy",
+              "page": 1,
+              "source": "myscheme/pmsy.md"
+            },
+            {
+              "title": "pmsy  1 booklet",
+              "page": 4,
+              "source": "myscheme_pdfs/pmsy__1_booklet.pdf"
+            }
+          ]
+        },
+        {
+          "question": "Is there a validity to the scheme benefits?",
+          "matched": false,
+          "retrieved": [
+            {
+              "title": "dacssiselosobcebc",
+              "page": 1,
+              "source": "myscheme/dacssiselosobcebc.md"
+            },
+            {
+              "title": "pmay g  2 guidelines english",
+              "page": 100,
+              "source": "myscheme_pdfs/pmay-g__2_guidelines_english.pdf"
+            },
+            {
+              "title": "pmay g  2 guidelines english",
+              "page": 102,
+              "source": "myscheme_pdfs/pmay-g__2_guidelines_english.pdf"
+            },
+            {
+              "title": "dsctawa  1 guidelines and application form",
+              "page": 3,
+              "source": "myscheme_pdfs/dsctawa__1_guidelines_and_application_form.pdf"
+            },
+            {
+              "title": "nfsmcss",
+              "page": 1,
+              "source": "myscheme/nfsmcss.md"
+            }
+          ]
+        },
+        {
+          "question": "Are contingencies covered under the research grant?",
+          "matched": false,
+          "retrieved": [
+            {
+              "title": "rgisfm  1 guidelines",
+              "page": 3,
+              "source": "myscheme_pdfs/rgisfm__1_guidelines.pdf"
+            },
+            {
+              "title": "rgisfm",
+              "page": 1,
+              "source": "myscheme/rgisfm.md"
+            },
+            {
+              "title": "rgisfm",
+              "page": 1,
+              "source": "myscheme/rgisfm.md"
+            },
+            {
+              "title": "prism c2 fwmpkhttptt",
+              "page": 1,
+              "source": "myscheme/prism-c2-fwmpkhttptt.md"
+            },
+            {
+              "title": "rgisfm  1 guidelines",
+              "page": 4,
+              "source": "myscheme_pdfs/rgisfm__1_guidelines.pdf"
+            }
+          ]
+        },
+        {
+          "question": "Is there a validity to the scheme benefits?",
+          "matched": false,
+          "retrieved": [
+            {
+              "title": "dacssiselosobcebc",
+              "page": 1,
+              "source": "myscheme/dacssiselosobcebc.md"
+            },
+            {
+              "title": "pmay g  2 guidelines english",
+              "page": 100,
+              "source": "myscheme_pdfs/pmay-g__2_guidelines_english.pdf"
+            },
+            {
+              "title": "pmay g  2 guidelines english",
+              "page": 102,
+              "source": "myscheme_pdfs/pmay-g__2_guidelines_english.pdf"
+            },
+            {
+              "title": "dsctawa  1 guidelines and application form",
+              "page": 3,
+              "source": "myscheme_pdfs/dsctawa__1_guidelines_and_application_form.pdf"
+            },
+            {
+              "title": "nfsmcss",
+              "page": 1,
+              "source": "myscheme/nfsmcss.md"
+            }
+          ]
+        },
+        {
+          "question": "What would be the mode of payment of the scholarship?",
+          "matched": false,
+          "retrieved": [
+            {
+              "title": "post st  1 guidelines",
+              "page": 11,
+              "source": "myscheme_pdfs/post-st__1_guidelines.pdf"
+            },
+            {
+              "title": "post st  1 guidelines",
+              "page": 4,
+              "source": "myscheme_pdfs/post-st__1_guidelines.pdf"
+            },
+            {
+              "title": "pg igssgc",
+              "page": 1,
+              "source": "myscheme/pg-igssgc.md"
+            },
+            {
+              "title": "post st",
+              "page": 1,
+              "source": "myscheme/post-st.md"
+            },
+            {
+              "title": "post st  1 guidelines",
+              "page": 12,
+              "source": "myscheme_pdfs/post-st__1_guidelines.pdf"
+            }
+          ]
+        },
+        {
+          "question": "What is the maximum allowable financial coverage provided for individuals undergoing minor surgical procedures like hernia, appendectomy, or the treatment of gynaecological diseases?",
+          "matched": true,
+          "retrieved": [
+            {
+              "title": "lws h",
+              "page": 1,
+              "source": "myscheme/lws-h.md"
+            },
+            {
+              "title": "lws h",
+              "page": 1,
+              "source": "myscheme/lws-h.md"
+            },
+            {
+              "title": "lws h",
+              "page": 1,
+              "source": "myscheme/lws-h.md"
+            },
+            {
+              "title": "hmdg",
+              "page": 1,
+              "source": "myscheme/hmdg.md"
+            },
+            {
+              "title": "avyay napsc hssc",
+              "page": 1,
+              "source": "myscheme/avyay-napsc-hssc.md"
+            }
+          ]
+        },
+        {
+          "question": "Is it possible for the family members of a recognized unorganised worker to claim financial assistance specifically meant for the purchase of spectacles?",
+          "matched": true,
+          "retrieved": [
+            {
+              "title": "lws h",
+              "page": 1,
+              "source": "myscheme/lws-h.md"
+            },
+            {
+              "title": "lws h",
+              "page": 1,
+              "source": "myscheme/lws-h.md"
+            },
+            {
+              "title": "mi hma nhdp  1 national handloom development programme nhdp",
+              "page": 54,
+              "source": "myscheme_pdfs/mi-hma-nhdp__1_national_handloom_development_programme_nhdp.pdf"
+            },
+            {
+              "title": "pm kisan",
+              "page": 1,
+              "source": "myscheme/pm-kisan.md"
+            },
+            {
+              "title": "mi hma nhdp",
+              "page": 1,
+              "source": "myscheme/mi-hma-nhdp.md"
+            }
+          ]
+        },
+        {
+          "question": "Who can benefit from the Micro-Finance Scheme?",
+          "matched": true,
+          "retrieved": [
+            {
+              "title": "mfs nmdfc",
+              "page": 1,
+              "source": "myscheme/mfs-nmdfc.md"
+            },
+            {
+              "title": "mfs nmdfc",
+              "page": 1,
+              "source": "myscheme/mfs-nmdfc.md"
+            },
+            {
+              "title": "kvyoj  1 guidelines page no 28",
+              "page": 9,
+              "source": "myscheme_pdfs/kvyoj__1_guidelines_page_no_28.pdf"
+            },
+            {
+              "title": "kvyoj  1 guidelines page no 28",
+              "page": 5,
+              "source": "myscheme_pdfs/kvyoj__1_guidelines_page_no_28.pdf"
+            },
+            {
+              "title": "pm kisan",
+              "page": 1,
+              "source": "myscheme/pm-kisan.md"
+            }
+          ]
+        },
+        {
+          "question": "How much loan can a member or group avail under this scheme?",
+          "matched": true,
+          "retrieved": [
+            {
+              "title": "mfs nmdfc",
+              "page": 1,
+              "source": "myscheme/mfs-nmdfc.md"
+            },
+            {
+              "title": "gbs",
+              "page": 1,
+              "source": "myscheme/gbs.md"
+            },
+            {
+              "title": "dacssiselosobcebc",
+              "page": 1,
+              "source": "myscheme/dacssiselosobcebc.md"
+            },
+            {
+              "title": "mi hma nhdp  1 national handloom development programme nhdp",
+              "page": 47,
+              "source": "myscheme_pdfs/mi-hma-nhdp__1_national_handloom_development_programme_nhdp.pdf"
+            },
+            {
+              "title": "dacssiselosobcebc",
+              "page": 1,
+              "source": "myscheme/dacssiselosobcebc.md"
+            }
+          ]
+        },
+        {
+          "question": "What specific type of legal entity must my business be incorporated as in order to be considered eligible for the financial assistance offered under this fund?",
+          "matched": true,
+          "retrieved": [
+            {
+              "title": "vcf sc",
+              "page": 1,
+              "source": "myscheme/vcf-sc.md"
+            },
+            {
+              "title": "vcf sc  1 faqs",
+              "page": 2,
+              "source": "myscheme_pdfs/vcf-sc__1_faqs.pdf"
+            },
+            {
+              "title": "vcf sc  1 faqs",
+              "page": 3,
+              "source": "myscheme_pdfs/vcf-sc__1_faqs.pdf"
+            },
+            {
+              "title": "vcf sc",
+              "page": 1,
+              "source": "myscheme/vcf-sc.md"
+            },
+            {
+              "title": "vcf sc",
+              "page": 1,
+              "source": "myscheme/vcf-sc.md"
+            }
+          ]
+        },
+        {
+          "question": "If my company is applying for financial assistance exceeding \u20b950,00,000/-, how long must the mandated minimum 51% Scheduled Caste shareholding have been continuously in place?",
+          "matched": true,
+          "retrieved": [
+            {
+              "title": "vcf sc",
+              "page": 1,
+              "source": "myscheme/vcf-sc.md"
+            },
+            {
+              "title": "vcf sc",
+              "page": 1,
+              "source": "myscheme/vcf-sc.md"
+            },
+            {
+              "title": "vcf sc",
+              "page": 1,
+              "source": "myscheme/vcf-sc.md"
+            },
+            {
+              "title": "vcf sc  1 faqs",
+              "page": 4,
+              "source": "myscheme_pdfs/vcf-sc__1_faqs.pdf"
+            },
+            {
+              "title": "vcf sc",
+              "page": 1,
+              "source": "myscheme/vcf-sc.md"
+            }
+          ]
+        },
+        {
+          "question": "What is Khadi Vikas Yojana (KGVY)?",
+          "matched": true,
+          "retrieved": [
+            {
+              "title": "kvyoj",
+              "page": 1,
+              "source": "myscheme/kvyoj.md"
+            },
+            {
+              "title": "kvyoj",
+              "page": 1,
+              "source": "myscheme/kvyoj.md"
+            },
+            {
+              "title": "kvyoj  1 guidelines page no 28",
+              "page": 30,
+              "source": "myscheme_pdfs/kvyoj__1_guidelines_page_no_28.pdf"
+            },
+            {
+              "title": "kvyoj",
+              "page": 1,
+              "source": "myscheme/kvyoj.md"
+            },
+            {
+              "title": "kvyoj",
+              "page": 1,
+              "source": "myscheme/kvyoj.md"
+            }
+          ]
+        },
+        {
+          "question": "What financial assistance is provided under the scheme?",
+          "matched": false,
+          "retrieved": [
+            {
+              "title": "pmay g",
+              "page": 1,
+              "source": "myscheme/pmay-g.md"
+            },
+            {
+              "title": "avyay napsc hssc",
+              "page": 1,
+              "source": "myscheme/avyay-napsc-hssc.md"
+            },
+            {
+              "title": "hmdg",
+              "page": 1,
+              "source": "myscheme/hmdg.md"
+            },
+            {
+              "title": "vcf sc  1 faqs",
+              "page": 3,
+              "source": "myscheme_pdfs/vcf-sc__1_faqs.pdf"
+            },
+            {
+              "title": "post st  1 guidelines",
+              "page": 14,
+              "source": "myscheme_pdfs/post-st__1_guidelines.pdf"
+            }
+          ]
+        },
+        {
+          "question": "What is the maximum loan amount eligible for subsidy?",
+          "matched": true,
+          "retrieved": [
+            {
+              "title": "dacssiselosobcebc",
+              "page": 1,
+              "source": "myscheme/dacssiselosobcebc.md"
+            },
+            {
+              "title": "pmay u  1 guidelines",
+              "page": 37,
+              "source": "myscheme_pdfs/pmay-u__1_guidelines.pdf"
+            },
+            {
+              "title": "pmay u  1 guidelines",
+              "page": 38,
+              "source": "myscheme_pdfs/pmay-u__1_guidelines.pdf"
+            },
+            {
+              "title": "gbs",
+              "page": 1,
+              "source": "myscheme/gbs.md"
+            },
+            {
+              "title": "faishl",
+              "page": 1,
+              "source": "myscheme/faishl.md"
+            }
+          ]
+        },
+        {
+          "question": "What percentage of interest is reimbursed?",
+          "matched": false,
+          "retrieved": [
+            {
+              "title": "pmay u  1 guidelines",
+              "page": 38,
+              "source": "myscheme_pdfs/pmay-u__1_guidelines.pdf"
+            },
+            {
+              "title": "pmay u  1 guidelines",
+              "page": 37,
+              "source": "myscheme_pdfs/pmay-u__1_guidelines.pdf"
+            },
+            {
+              "title": "sre randr",
+              "page": 1,
+              "source": "myscheme/sre-randr.md"
+            },
+            {
+              "title": "vcf sc",
+              "page": 1,
+              "source": "myscheme/vcf-sc.md"
+            },
+            {
+              "title": "pmay u  1 guidelines",
+              "page": 67,
+              "source": "myscheme_pdfs/pmay-u__1_guidelines.pdf"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "mode": "hybrid",
+      "k": 5,
+      "answerable": 48,
+      "hits_found": 44,
+      "recall_at_k": 0.9167,
+      "rows": [
+        {
+          "question": "Whether the benefits of the scheme are admissible to only Small & Marginal Farmers' (SMF) families?",
+          "matched": true,
+          "retrieved": [
+            {
+              "title": "pm kisan",
+              "page": 1,
+              "source": "myscheme/pm-kisan.md"
+            },
+            {
+              "title": "pm kisan  1 scheme guidelines",
+              "page": 2,
+              "source": "myscheme_pdfs/pm-kisan__1_scheme_guidelines.pdf"
+            },
+            {
+              "title": "sample scheme 2025",
+              "page": 1,
+              "source": "sample_scheme_2025.md"
+            },
+            {
+              "title": "nfsmcss",
+              "page": 1,
+              "source": "myscheme/nfsmcss.md"
+            },
+            {
+              "title": "pm kisan",
+              "page": 1,
+              "source": "myscheme/pm-kisan.md"
+            }
+          ]
+        },
+        {
+          "question": "Will any individual or farmer family owning more than 2 hectare of cultivable land get any benefit under the scheme?",
+          "matched": true,
+          "retrieved": [
+            {
+              "title": "pm kisan",
+              "page": 1,
+              "source": "myscheme/pm-kisan.md"
+            },
+            {
+              "title": "pm kisan  1 scheme guidelines",
+              "page": 4,
+              "source": "myscheme_pdfs/pm-kisan__1_scheme_guidelines.pdf"
+            },
+            {
+              "title": "pm kisan  1 scheme guidelines",
+              "page": 2,
+              "source": "myscheme_pdfs/pm-kisan__1_scheme_guidelines.pdf"
+            },
+            {
+              "title": "pm kisan  1 scheme guidelines",
+              "page": 4,
+              "source": "myscheme_pdfs/pm-kisan__1_scheme_guidelines.pdf"
+            },
+            {
+              "title": "pm kisan  1 scheme guidelines",
+              "page": 3,
+              "source": "myscheme_pdfs/pm-kisan__1_scheme_guidelines.pdf"
+            }
+          ]
+        },
+        {
+          "question": "What is the validity period of the Kisan Credit Card?",
+          "matched": true,
+          "retrieved": [
+            {
+              "title": "kcc",
+              "page": 1,
+              "source": "myscheme/kcc.md"
+            },
+            {
+              "title": "kcc",
+              "page": 1,
+              "source": "myscheme/kcc.md"
+            },
+            {
+              "title": "kcc",
+              "page": 1,
+              "source": "myscheme/kcc.md"
+            },
+            {
+              "title": "kcc",
+              "page": 1,
+              "source": "myscheme/kcc.md"
+            },
+            {
+              "title": "kcc",
+              "page": 1,
+              "source": "myscheme/kcc.md"
+            }
+          ]
+        },
+        {
+          "question": "What is the age requirement in order to apply for a Kisan Credit Card ?",
+          "matched": true,
+          "retrieved": [
+            {
+              "title": "kcc",
+              "page": 1,
+              "source": "myscheme/kcc.md"
+            },
+            {
+              "title": "kcc",
+              "page": 1,
+              "source": "myscheme/kcc.md"
+            },
+            {
+              "title": "kcc",
+              "page": 1,
+              "source": "myscheme/kcc.md"
+            },
+            {
+              "title": "kcc",
+              "page": 1,
+              "source": "myscheme/kcc.md"
+            },
+            {
+              "title": "kcc",
+              "page": 1,
+              "source": "myscheme/kcc.md"
+            }
+          ]
+        },
+        {
+          "question": "Is the entire mission implemented as Centrally Sponsored Scheme (CSS)?",
+          "matched": true,
+          "retrieved": [
+            {
+              "title": "pmay u  1 guidelines",
+              "page": 15,
+              "source": "myscheme_pdfs/pmay-u__1_guidelines.pdf"
+            },
+            {
+              "title": "pmay u  1 guidelines",
+              "page": 10,
+              "source": "myscheme_pdfs/pmay-u__1_guidelines.pdf"
+            },
+            {
+              "title": "pmay u  1 guidelines",
+              "page": 87,
+              "source": "myscheme_pdfs/pmay-u__1_guidelines.pdf"
+            },
+            {
+              "title": "pmay u",
+              "page": 1,
+              "source": "myscheme/pmay-u.md"
+            },
+            {
+              "title": "pmay u  1 guidelines",
+              "page": 57,
+              "source": "myscheme_pdfs/pmay-u__1_guidelines.pdf"
+            }
+          ]
+        },
+        {
+          "question": "I need to know the technical specifications, construction standards of the houses/slums that will be built under this scheme?",
+          "matched": true,
+          "retrieved": [
+            {
+              "title": "pmay u",
+              "page": 1,
+              "source": "myscheme/pmay-u.md"
+            },
+            {
+              "title": "pmay u  1 guidelines",
+              "page": 21,
+              "source": "myscheme_pdfs/pmay-u__1_guidelines.pdf"
+            },
+            {
+              "title": "pmay u  1 guidelines",
+              "page": 20,
+              "source": "myscheme_pdfs/pmay-u__1_guidelines.pdf"
+            },
+            {
+              "title": "pmay u  1 guidelines",
+              "page": 26,
+              "source": "myscheme_pdfs/pmay-u__1_guidelines.pdf"
+            },
+            {
+              "title": "pmay u  1 guidelines",
+              "page": 58,
+              "source": "myscheme_pdfs/pmay-u__1_guidelines.pdf"
+            }
+          ]
+        },
+        {
+          "question": "What assistance in convergence with MGNREGA is provided under PMAY-G?",
+          "matched": true,
+          "retrieved": [
+            {
+              "title": "pmay g",
+              "page": 1,
+              "source": "myscheme/pmay-g.md"
+            },
+            {
+              "title": "pmay g  2 guidelines english",
+              "page": 52,
+              "source": "myscheme_pdfs/pmay-g__2_guidelines_english.pdf"
+            },
+            {
+              "title": "pmay g  2 guidelines english",
+              "page": 53,
+              "source": "myscheme_pdfs/pmay-g__2_guidelines_english.pdf"
+            },
+            {
+              "title": "pmay g  2 guidelines english",
+              "page": 8,
+              "source": "myscheme_pdfs/pmay-g__2_guidelines_english.pdf"
+            },
+            {
+              "title": "pmay g  2 guidelines english",
+              "page": 17,
+              "source": "myscheme_pdfs/pmay-g__2_guidelines_english.pdf"
+            }
+          ]
+        },
+        {
+          "question": "What assistance in convergence with SBM-G is provided under PMAY-G?",
+          "matched": true,
+          "retrieved": [
+            {
+              "title": "pmay g  2 guidelines english",
+              "page": 52,
+              "source": "myscheme_pdfs/pmay-g__2_guidelines_english.pdf"
+            },
+            {
+              "title": "pmay g",
+              "page": 1,
+              "source": "myscheme/pmay-g.md"
+            },
+            {
+              "title": "pmay g  2 guidelines english",
+              "page": 8,
+              "source": "myscheme_pdfs/pmay-g__2_guidelines_english.pdf"
+            },
+            {
+              "title": "pmay g  2 guidelines english",
+              "page": 6,
+              "source": "myscheme_pdfs/pmay-g__2_guidelines_english.pdf"
+            },
+            {
+              "title": "pmay u  1 guidelines",
+              "page": 42,
+              "source": "myscheme_pdfs/pmay-u__1_guidelines.pdf"
+            }
+          ]
+        },
+        {
+          "question": "Is There Any Provision For Reimbursement of Hospitalization expenses following accident Resulting In Death Or Disablement?",
+          "matched": true,
+          "retrieved": [
+            {
+              "title": "pmsby",
+              "page": 1,
+              "source": "myscheme/pmsby.md"
+            },
+            {
+              "title": "pmsby",
+              "page": 1,
+              "source": "myscheme/pmsby.md"
+            },
+            {
+              "title": "pmsby  1 scheme guidelines",
+              "page": 1,
+              "source": "myscheme_pdfs/pmsby__1_scheme_guidelines.pdf"
+            },
+            {
+              "title": "pmsby",
+              "page": 1,
+              "source": "myscheme/pmsby.md"
+            },
+            {
+              "title": "pmsby",
+              "page": 1,
+              "source": "myscheme/pmsby.md"
+            }
+          ]
+        },
+        {
+          "question": "Who Can Claim Insurance Benefit In Case Of Death Of The Bank Account Holder Who Gave The Enrolment Form?",
+          "matched": true,
+          "retrieved": [
+            {
+              "title": "pmsby",
+              "page": 1,
+              "source": "myscheme/pmsby.md"
+            },
+            {
+              "title": "pmsby",
+              "page": 1,
+              "source": "myscheme/pmsby.md"
+            },
+            {
+              "title": "pmsby  1 scheme guidelines",
+              "page": 3,
+              "source": "myscheme_pdfs/pmsby__1_scheme_guidelines.pdf"
+            },
+            {
+              "title": "pmsby  1 scheme guidelines",
+              "page": 2,
+              "source": "myscheme_pdfs/pmsby__1_scheme_guidelines.pdf"
+            },
+            {
+              "title": "pmsby",
+              "page": 1,
+              "source": "myscheme/pmsby.md"
+            }
+          ]
+        },
+        {
+          "question": "What is the nature and size of the loan under the Stand-Up India Scheme?",
+          "matched": true,
+          "retrieved": [
+            {
+              "title": "sui",
+              "page": 1,
+              "source": "myscheme/sui.md"
+            },
+            {
+              "title": "sui",
+              "page": 1,
+              "source": "myscheme/sui.md"
+            },
+            {
+              "title": "pmay g",
+              "page": 1,
+              "source": "myscheme/pmay-g.md"
+            },
+            {
+              "title": "pmay u  1 guidelines",
+              "page": 66,
+              "source": "myscheme_pdfs/pmay-u__1_guidelines.pdf"
+            },
+            {
+              "title": "mfs nmdfc",
+              "page": 1,
+              "source": "myscheme/mfs-nmdfc.md"
+            }
+          ]
+        },
+        {
+          "question": "How much will be the interest rate for the loan?",
+          "matched": true,
+          "retrieved": [
+            {
+              "title": "mi hma nhdp  1 national handloom development programme nhdp",
+              "page": 47,
+              "source": "myscheme_pdfs/mi-hma-nhdp__1_national_handloom_development_programme_nhdp.pdf"
+            },
+            {
+              "title": "dacssiselosobcebc",
+              "page": 1,
+              "source": "myscheme/dacssiselosobcebc.md"
+            },
+            {
+              "title": "dacssiselosobcebc",
+              "page": 1,
+              "source": "myscheme/dacssiselosobcebc.md"
+            },
+            {
+              "title": "sui",
+              "page": 1,
+              "source": "myscheme/sui.md"
+            },
+            {
+              "title": "gbs",
+              "page": 1,
+              "source": "myscheme/gbs.md"
+            }
+          ]
+        },
+        {
+          "question": "What happens if I wish to open a store right next to a large private hospital with over one hundred beds, considering there is usually a strict distance rule?",
+          "matched": true,
+          "retrieved": [
+            {
+              "title": "pmbjp",
+              "page": 1,
+              "source": "myscheme/pmbjp.md"
+            },
+            {
+              "title": "pmbjp",
+              "page": 1,
+              "source": "myscheme/pmbjp.md"
+            },
+            {
+              "title": "hmdg",
+              "page": 1,
+              "source": "myscheme/hmdg.md"
+            },
+            {
+              "title": "pmbjp",
+              "page": 1,
+              "source": "myscheme/pmbjp.md"
+            },
+            {
+              "title": "pmbjp",
+              "page": 1,
+              "source": "myscheme/pmbjp.md"
+            }
+          ]
+        },
+        {
+          "question": "I am looking to lease a commercial property to set up my retail pharmacy business, but I need to know the exact minimum physical dimensions legally required to be eligible.",
+          "matched": true,
+          "retrieved": [
+            {
+              "title": "pmbjp",
+              "page": 1,
+              "source": "myscheme/pmbjp.md"
+            },
+            {
+              "title": "pmbjp",
+              "page": 1,
+              "source": "myscheme/pmbjp.md"
+            },
+            {
+              "title": "pmbjp",
+              "page": 1,
+              "source": "myscheme/pmbjp.md"
+            },
+            {
+              "title": "mda fert",
+              "page": 1,
+              "source": "myscheme/mda-fert.md"
+            },
+            {
+              "title": "pmbjp",
+              "page": 1,
+              "source": "myscheme/pmbjp.md"
+            }
+          ]
+        },
+        {
+          "question": "What is IFA Supplementation?",
+          "matched": true,
+          "retrieved": [
+            {
+              "title": "sag",
+              "page": 1,
+              "source": "myscheme/sag.md"
+            },
+            {
+              "title": "sag  1 guidelines",
+              "page": 41,
+              "source": "myscheme_pdfs/sag__1_guidelines.pdf"
+            },
+            {
+              "title": "sag  1 guidelines",
+              "page": 20,
+              "source": "myscheme_pdfs/sag__1_guidelines.pdf"
+            },
+            {
+              "title": "sag",
+              "page": 1,
+              "source": "myscheme/sag.md"
+            },
+            {
+              "title": "sag  1 guidelines",
+              "page": 15,
+              "source": "myscheme_pdfs/sag__1_guidelines.pdf"
+            }
+          ]
+        },
+        {
+          "question": "When is the general health check-up for adolescent girls organized?",
+          "matched": true,
+          "retrieved": [
+            {
+              "title": "sag",
+              "page": 1,
+              "source": "myscheme/sag.md"
+            },
+            {
+              "title": "sag",
+              "page": 1,
+              "source": "myscheme/sag.md"
+            },
+            {
+              "title": "sag  1 guidelines",
+              "page": 39,
+              "source": "myscheme_pdfs/sag__1_guidelines.pdf"
+            },
+            {
+              "title": "sag",
+              "page": 1,
+              "source": "myscheme/sag.md"
+            },
+            {
+              "title": "sag  1 guidelines",
+              "page": 39,
+              "source": "myscheme_pdfs/sag__1_guidelines.pdf"
+            }
+          ]
+        },
+        {
+          "question": "What is the main objective of the Pre-Matric Scholarship for OBCs?",
+          "matched": true,
+          "retrieved": [
+            {
+              "title": "csspremsobcsi  1 guidelines",
+              "page": 2,
+              "source": "myscheme_pdfs/csspremsobcsi__1_guidelines.pdf"
+            },
+            {
+              "title": "csspremsobcsi",
+              "page": 1,
+              "source": "myscheme/csspremsobcsi.md"
+            },
+            {
+              "title": "csspremsobcsi",
+              "page": 1,
+              "source": "myscheme/csspremsobcsi.md"
+            },
+            {
+              "title": "csspremsobcsi  1 guidelines",
+              "page": 2,
+              "source": "myscheme_pdfs/csspremsobcsi__1_guidelines.pdf"
+            },
+            {
+              "title": "post st  1 guidelines",
+              "page": 2,
+              "source": "myscheme_pdfs/post-st__1_guidelines.pdf"
+            }
+          ]
+        },
+        {
+          "question": "How is the income of the parents or guardians calculated for scholarship eligibility?",
+          "matched": true,
+          "retrieved": [
+            {
+              "title": "csspremsobcsi  1 guidelines",
+              "page": 2,
+              "source": "myscheme_pdfs/csspremsobcsi__1_guidelines.pdf"
+            },
+            {
+              "title": "post st  1 guidelines",
+              "page": 4,
+              "source": "myscheme_pdfs/post-st__1_guidelines.pdf"
+            },
+            {
+              "title": "post st",
+              "page": 1,
+              "source": "myscheme/post-st.md"
+            },
+            {
+              "title": "post st  1 guidelines",
+              "page": 5,
+              "source": "myscheme_pdfs/post-st__1_guidelines.pdf"
+            },
+            {
+              "title": "csspremsobcsi",
+              "page": 1,
+              "source": "myscheme/csspremsobcsi.md"
+            }
+          ]
+        },
+        {
+          "question": "By When Shall The Scholarship Become Payable?",
+          "matched": true,
+          "retrieved": [
+            {
+              "title": "post st",
+              "page": 1,
+              "source": "myscheme/post-st.md"
+            },
+            {
+              "title": "post st",
+              "page": 1,
+              "source": "myscheme/post-st.md"
+            },
+            {
+              "title": "post st  1 guidelines",
+              "page": 11,
+              "source": "myscheme_pdfs/post-st__1_guidelines.pdf"
+            },
+            {
+              "title": "csspremsobcsi  1 guidelines",
+              "page": 4,
+              "source": "myscheme_pdfs/csspremsobcsi__1_guidelines.pdf"
+            },
+            {
+              "title": "csspremsobcsi",
+              "page": 1,
+              "source": "myscheme/csspremsobcsi.md"
+            }
+          ]
+        },
+        {
+          "question": "Is There A Validity To The Scheme Benefits?",
+          "matched": true,
+          "retrieved": [
+            {
+              "title": "post st",
+              "page": 1,
+              "source": "myscheme/post-st.md"
+            },
+            {
+              "title": "nfsmcss",
+              "page": 1,
+              "source": "myscheme/nfsmcss.md"
+            },
+            {
+              "title": "pmay u",
+              "page": 1,
+              "source": "myscheme/pmay-u.md"
+            },
+            {
+              "title": "sag",
+              "page": 1,
+              "source": "myscheme/sag.md"
+            },
+            {
+              "title": "dacssiselosobcebc",
+              "page": 1,
+              "source": "myscheme/dacssiselosobcebc.md"
+            }
+          ]
+        },
+        {
+          "question": "Whether The Candidate Has To Select \u201cScholarship\u201d Or \u201cIncentive\u201d In The Type Of Scholarship For Applying Under The Scheme?",
+          "matched": true,
+          "retrieved": [
+            {
+              "title": "pg igssgc  2 faqs",
+              "page": 1,
+              "source": "myscheme_pdfs/pg-igssgc__2_faqs.pdf"
+            },
+            {
+              "title": "pg igssgc",
+              "page": 1,
+              "source": "myscheme/pg-igssgc.md"
+            },
+            {
+              "title": "post st  1 guidelines",
+              "page": 13,
+              "source": "myscheme_pdfs/post-st__1_guidelines.pdf"
+            },
+            {
+              "title": "pg igssgc",
+              "page": 1,
+              "source": "myscheme/pg-igssgc.md"
+            },
+            {
+              "title": "post st  1 guidelines",
+              "page": 4,
+              "source": "myscheme_pdfs/post-st__1_guidelines.pdf"
+            }
+          ]
+        },
+        {
+          "question": "Whether A Girl Child With A Brother In The Family Is Eligible To Be Considered Under The Scheme For Award Of Scholarship?",
+          "matched": true,
+          "retrieved": [
+            {
+              "title": "pg igssgc  2 faqs",
+              "page": 1,
+              "source": "myscheme_pdfs/pg-igssgc__2_faqs.pdf"
+            },
+            {
+              "title": "pg igssgc  1 guidelines",
+              "page": 2,
+              "source": "myscheme_pdfs/pg-igssgc__1_guidelines.pdf"
+            },
+            {
+              "title": "pg igssgc",
+              "page": 1,
+              "source": "myscheme/pg-igssgc.md"
+            },
+            {
+              "title": "pg igssgc",
+              "page": 1,
+              "source": "myscheme/pg-igssgc.md"
+            },
+            {
+              "title": "pg igssgc",
+              "page": 1,
+              "source": "myscheme/pg-igssgc.md"
+            }
+          ]
+        },
+        {
+          "question": "If my habitation is seeking the installation and operation of a new Anganwadi Centre facility, what is the modified minimum population requirement for its establishment?",
+          "matched": true,
+          "retrieved": [
+            {
+              "title": "pm janman",
+              "page": 1,
+              "source": "myscheme/pm-janman.md"
+            },
+            {
+              "title": "pm janman",
+              "page": 1,
+              "source": "myscheme/pm-janman.md"
+            },
+            {
+              "title": "hsfepqiisaradocscrnpkaos",
+              "page": 1,
+              "source": "myscheme/hsfepqiisaradocscrnpkaos.md"
+            },
+            {
+              "title": "avyay napsc hssc",
+              "page": 1,
+              "source": "myscheme/avyay-napsc-hssc.md"
+            },
+            {
+              "title": "vcf sc",
+              "page": 1,
+              "source": "myscheme/vcf-sc.md"
+            }
+          ]
+        },
+        {
+          "question": "What is the core characteristic I must possess to be considered a target beneficiary for all the infrastructure and welfare improvements offered by this major mission?",
+          "matched": true,
+          "retrieved": [
+            {
+              "title": "pm janman",
+              "page": 1,
+              "source": "myscheme/pm-janman.md"
+            },
+            {
+              "title": "pm janman",
+              "page": 1,
+              "source": "myscheme/pm-janman.md"
+            },
+            {
+              "title": "pmay u  1 guidelines",
+              "page": 77,
+              "source": "myscheme_pdfs/pmay-u__1_guidelines.pdf"
+            },
+            {
+              "title": "prism c2 fwmpkhttptt",
+              "page": 1,
+              "source": "myscheme/prism-c2-fwmpkhttptt.md"
+            },
+            {
+              "title": "pmay u  1 guidelines",
+              "page": 23,
+              "source": "myscheme_pdfs/pmay-u__1_guidelines.pdf"
+            }
+          ]
+        },
+        {
+          "question": "What are the components supported under the scheme?",
+          "matched": true,
+          "retrieved": [
+            {
+              "title": "pm vikas",
+              "page": 1,
+              "source": "myscheme/pm-vikas.md"
+            },
+            {
+              "title": "mi hma nhdp  1 national handloom development programme nhdp",
+              "page": 3,
+              "source": "myscheme_pdfs/mi-hma-nhdp__1_national_handloom_development_programme_nhdp.pdf"
+            },
+            {
+              "title": "pm vikas",
+              "page": 1,
+              "source": "myscheme/pm-vikas.md"
+            },
+            {
+              "title": "kvyoj  1 guidelines page no 28",
+              "page": 35,
+              "source": "myscheme_pdfs/kvyoj__1_guidelines_page_no_28.pdf"
+            },
+            {
+              "title": "mda fert",
+              "page": 1,
+              "source": "myscheme/mda-fert.md"
+            }
+          ]
+        },
+        {
+          "question": "What are the skills taught under the scheme?",
+          "matched": true,
+          "retrieved": [
+            {
+              "title": "pm vikas",
+              "page": 1,
+              "source": "myscheme/pm-vikas.md"
+            },
+            {
+              "title": "pm vikas",
+              "page": 1,
+              "source": "myscheme/pm-vikas.md"
+            },
+            {
+              "title": "mi hma nhdp  1 national handloom development programme nhdp",
+              "page": 3,
+              "source": "myscheme_pdfs/mi-hma-nhdp__1_national_handloom_development_programme_nhdp.pdf"
+            },
+            {
+              "title": "sag  1 guidelines",
+              "page": 75,
+              "source": "myscheme_pdfs/sag__1_guidelines.pdf"
+            },
+            {
+              "title": "isfepqiisaradocscildrwhs",
+              "page": 1,
+              "source": "myscheme/isfepqiisaradocscildrwhs.md"
+            }
+          ]
+        },
+        {
+          "question": "What is PM POSHAN Scheme?",
+          "matched": true,
+          "retrieved": [
+            {
+              "title": "pm poshan",
+              "page": 1,
+              "source": "myscheme/pm-poshan.md"
+            },
+            {
+              "title": "pm poshan",
+              "page": 1,
+              "source": "myscheme/pm-poshan.md"
+            },
+            {
+              "title": "sag  1 guidelines",
+              "page": 17,
+              "source": "myscheme_pdfs/sag__1_guidelines.pdf"
+            },
+            {
+              "title": "sag  1 guidelines",
+              "page": 52,
+              "source": "myscheme_pdfs/sag__1_guidelines.pdf"
+            },
+            {
+              "title": "pm poshan",
+              "page": 1,
+              "source": "myscheme/pm-poshan.md"
+            }
+          ]
+        },
+        {
+          "question": "Who is eligible to benefit from PM POSHAN?",
+          "matched": true,
+          "retrieved": [
+            {
+              "title": "pm poshan",
+              "page": 1,
+              "source": "myscheme/pm-poshan.md"
+            },
+            {
+              "title": "pm kisan",
+              "page": 1,
+              "source": "myscheme/pm-kisan.md"
+            },
+            {
+              "title": "pm kisan",
+              "page": 1,
+              "source": "myscheme/pm-kisan.md"
+            },
+            {
+              "title": "pm poshan",
+              "page": 1,
+              "source": "myscheme/pm-poshan.md"
+            },
+            {
+              "title": "pm poshan",
+              "page": 1,
+              "source": "myscheme/pm-poshan.md"
+            }
+          ]
+        },
+        {
+          "question": "Is there any age criteria for availing scheme benefits?",
+          "matched": true,
+          "retrieved": [
+            {
+              "title": "sag",
+              "page": 1,
+              "source": "myscheme/sag.md"
+            },
+            {
+              "title": "nfsmcss",
+              "page": 1,
+              "source": "myscheme/nfsmcss.md"
+            },
+            {
+              "title": "sag",
+              "page": 1,
+              "source": "myscheme/sag.md"
+            },
+            {
+              "title": "nswf",
+              "page": 1,
+              "source": "myscheme/nswf.md"
+            },
+            {
+              "title": "lws h",
+              "page": 1,
+              "source": "myscheme/lws-h.md"
+            }
+          ]
+        },
+        {
+          "question": "Is there a preference for certain gender /caste of farmers?",
+          "matched": true,
+          "retrieved": [
+            {
+              "title": "nfsmcss",
+              "page": 1,
+              "source": "myscheme/nfsmcss.md"
+            },
+            {
+              "title": "hsfepqiisaradocscrnpkaos",
+              "page": 1,
+              "source": "myscheme/hsfepqiisaradocscrnpkaos.md"
+            },
+            {
+              "title": "pm kisan  1 scheme guidelines",
+              "page": 2,
+              "source": "myscheme_pdfs/pm-kisan__1_scheme_guidelines.pdf"
+            },
+            {
+              "title": "pm kisan  1 scheme guidelines",
+              "page": 6,
+              "source": "myscheme_pdfs/pm-kisan__1_scheme_guidelines.pdf"
+            },
+            {
+              "title": "pm kisan",
+              "page": 1,
+              "source": "myscheme/pm-kisan.md"
+            }
+          ]
+        },
+        {
+          "question": "What is the \"RKVY Soil Health and Fertility - Soil Health Card Scheme\"?",
+          "matched": true,
+          "retrieved": [
+            {
+              "title": "rkvyshfshc",
+              "page": 1,
+              "source": "myscheme/rkvyshfshc.md"
+            },
+            {
+              "title": "rkvyshfshc",
+              "page": 1,
+              "source": "myscheme/rkvyshfshc.md"
+            },
+            {
+              "title": "rkvyshfshc",
+              "page": 1,
+              "source": "myscheme/rkvyshfshc.md"
+            },
+            {
+              "title": "nfsmcss  2 amendment",
+              "page": 17,
+              "source": "myscheme_pdfs/nfsmcss__2_amendment.pdf"
+            },
+            {
+              "title": "sag",
+              "page": 1,
+              "source": "myscheme/sag.md"
+            }
+          ]
+        },
+        {
+          "question": "Which ministry implements this scheme?",
+          "matched": false,
+          "retrieved": [
+            {
+              "title": "nfsmcss",
+              "page": 1,
+              "source": "myscheme/nfsmcss.md"
+            },
+            {
+              "title": "nfsmcss",
+              "page": 1,
+              "source": "myscheme/nfsmcss.md"
+            },
+            {
+              "title": "nfsmcss  1 guidelines",
+              "page": 183,
+              "source": "myscheme_pdfs/nfsmcss__1_guidelines.pdf"
+            },
+            {
+              "title": "dacssiselosobcebc",
+              "page": 1,
+              "source": "myscheme/dacssiselosobcebc.md"
+            },
+            {
+              "title": "pmay u  1 guidelines",
+              "page": 10,
+              "source": "myscheme_pdfs/pmay-u__1_guidelines.pdf"
+            }
+          ]
+        },
+        {
+          "question": "What is SVAMITVA and what does it stand for?",
+          "matched": true,
+          "retrieved": [
+            {
+              "title": "pmsy",
+              "page": 1,
+              "source": "myscheme/pmsy.md"
+            },
+            {
+              "title": "pmsy",
+              "page": 1,
+              "source": "myscheme/pmsy.md"
+            },
+            {
+              "title": "pmsy",
+              "page": 1,
+              "source": "myscheme/pmsy.md"
+            },
+            {
+              "title": "pmsy  1 booklet",
+              "page": 12,
+              "source": "myscheme_pdfs/pmsy__1_booklet.pdf"
+            },
+            {
+              "title": "pmsy",
+              "page": 1,
+              "source": "myscheme/pmsy.md"
+            }
+          ]
+        },
+        {
+          "question": "When was the Pilot Phase of the SVAMITVA scheme launched?",
+          "matched": true,
+          "retrieved": [
+            {
+              "title": "pmsy",
+              "page": 1,
+              "source": "myscheme/pmsy.md"
+            },
+            {
+              "title": "pmsy",
+              "page": 1,
+              "source": "myscheme/pmsy.md"
+            },
+            {
+              "title": "pmsy  1 booklet",
+              "page": 4,
+              "source": "myscheme_pdfs/pmsy__1_booklet.pdf"
+            },
+            {
+              "title": "pmsy",
+              "page": 1,
+              "source": "myscheme/pmsy.md"
+            },
+            {
+              "title": "pmsy  1 booklet",
+              "page": 33,
+              "source": "myscheme_pdfs/pmsy__1_booklet.pdf"
+            }
+          ]
+        },
+        {
+          "question": "Is there a validity to the scheme benefits?",
+          "matched": false,
+          "retrieved": [
+            {
+              "title": "post st",
+              "page": 1,
+              "source": "myscheme/post-st.md"
+            },
+            {
+              "title": "nfsmcss",
+              "page": 1,
+              "source": "myscheme/nfsmcss.md"
+            },
+            {
+              "title": "pmay u",
+              "page": 1,
+              "source": "myscheme/pmay-u.md"
+            },
+            {
+              "title": "sag",
+              "page": 1,
+              "source": "myscheme/sag.md"
+            },
+            {
+              "title": "dacssiselosobcebc",
+              "page": 1,
+              "source": "myscheme/dacssiselosobcebc.md"
+            }
+          ]
+        },
+        {
+          "question": "Are contingencies covered under the research grant?",
+          "matched": true,
+          "retrieved": [
+            {
+              "title": "rgisfm",
+              "page": 1,
+              "source": "myscheme/rgisfm.md"
+            },
+            {
+              "title": "wos a",
+              "page": 1,
+              "source": "myscheme/wos-a.md"
+            },
+            {
+              "title": "rgisfm  1 guidelines",
+              "page": 3,
+              "source": "myscheme_pdfs/rgisfm__1_guidelines.pdf"
+            },
+            {
+              "title": "rgisfm  1 guidelines",
+              "page": 2,
+              "source": "myscheme_pdfs/rgisfm__1_guidelines.pdf"
+            },
+            {
+              "title": "rgisfm",
+              "page": 1,
+              "source": "myscheme/rgisfm.md"
+            }
+          ]
+        },
+        {
+          "question": "Is there a validity to the scheme benefits?",
+          "matched": false,
+          "retrieved": [
+            {
+              "title": "post st",
+              "page": 1,
+              "source": "myscheme/post-st.md"
+            },
+            {
+              "title": "nfsmcss",
+              "page": 1,
+              "source": "myscheme/nfsmcss.md"
+            },
+            {
+              "title": "pmay u",
+              "page": 1,
+              "source": "myscheme/pmay-u.md"
+            },
+            {
+              "title": "sag",
+              "page": 1,
+              "source": "myscheme/sag.md"
+            },
+            {
+              "title": "dacssiselosobcebc",
+              "page": 1,
+              "source": "myscheme/dacssiselosobcebc.md"
+            }
+          ]
+        },
+        {
+          "question": "What would be the mode of payment of the scholarship?",
+          "matched": false,
+          "retrieved": [
+            {
+              "title": "post st",
+              "page": 1,
+              "source": "myscheme/post-st.md"
+            },
+            {
+              "title": "post st  1 guidelines",
+              "page": 11,
+              "source": "myscheme_pdfs/post-st__1_guidelines.pdf"
+            },
+            {
+              "title": "post st  1 guidelines",
+              "page": 12,
+              "source": "myscheme_pdfs/post-st__1_guidelines.pdf"
+            },
+            {
+              "title": "pg igssgc  1 guidelines",
+              "page": 4,
+              "source": "myscheme_pdfs/pg-igssgc__1_guidelines.pdf"
+            },
+            {
+              "title": "post st",
+              "page": 1,
+              "source": "myscheme/post-st.md"
+            }
+          ]
+        },
+        {
+          "question": "What is the maximum allowable financial coverage provided for individuals undergoing minor surgical procedures like hernia, appendectomy, or the treatment of gynaecological diseases?",
+          "matched": true,
+          "retrieved": [
+            {
+              "title": "lws h",
+              "page": 1,
+              "source": "myscheme/lws-h.md"
+            },
+            {
+              "title": "lws h",
+              "page": 1,
+              "source": "myscheme/lws-h.md"
+            },
+            {
+              "title": "lws h",
+              "page": 1,
+              "source": "myscheme/lws-h.md"
+            },
+            {
+              "title": "hmdg",
+              "page": 1,
+              "source": "myscheme/hmdg.md"
+            },
+            {
+              "title": "lws h",
+              "page": 1,
+              "source": "myscheme/lws-h.md"
+            }
+          ]
+        },
+        {
+          "question": "Is it possible for the family members of a recognized unorganised worker to claim financial assistance specifically meant for the purchase of spectacles?",
+          "matched": true,
+          "retrieved": [
+            {
+              "title": "lws h",
+              "page": 1,
+              "source": "myscheme/lws-h.md"
+            },
+            {
+              "title": "lws h",
+              "page": 1,
+              "source": "myscheme/lws-h.md"
+            },
+            {
+              "title": "lws h",
+              "page": 1,
+              "source": "myscheme/lws-h.md"
+            },
+            {
+              "title": "mi hma nhdp  1 national handloom development programme nhdp",
+              "page": 86,
+              "source": "myscheme_pdfs/mi-hma-nhdp__1_national_handloom_development_programme_nhdp.pdf"
+            },
+            {
+              "title": "mi hma nhdp  1 national handloom development programme nhdp",
+              "page": 54,
+              "source": "myscheme_pdfs/mi-hma-nhdp__1_national_handloom_development_programme_nhdp.pdf"
+            }
+          ]
+        },
+        {
+          "question": "Who can benefit from the Micro-Finance Scheme?",
+          "matched": true,
+          "retrieved": [
+            {
+              "title": "mfs nmdfc",
+              "page": 1,
+              "source": "myscheme/mfs-nmdfc.md"
+            },
+            {
+              "title": "mfs nmdfc",
+              "page": 1,
+              "source": "myscheme/mfs-nmdfc.md"
+            },
+            {
+              "title": "kcc",
+              "page": 1,
+              "source": "myscheme/kcc.md"
+            },
+            {
+              "title": "pmsby",
+              "page": 1,
+              "source": "myscheme/pmsby.md"
+            },
+            {
+              "title": "kvyoj  1 guidelines page no 28",
+              "page": 9,
+              "source": "myscheme_pdfs/kvyoj__1_guidelines_page_no_28.pdf"
+            }
+          ]
+        },
+        {
+          "question": "How much loan can a member or group avail under this scheme?",
+          "matched": true,
+          "retrieved": [
+            {
+              "title": "mfs nmdfc",
+              "page": 1,
+              "source": "myscheme/mfs-nmdfc.md"
+            },
+            {
+              "title": "dacssiselosobcebc",
+              "page": 1,
+              "source": "myscheme/dacssiselosobcebc.md"
+            },
+            {
+              "title": "sui",
+              "page": 1,
+              "source": "myscheme/sui.md"
+            },
+            {
+              "title": "gbs",
+              "page": 1,
+              "source": "myscheme/gbs.md"
+            },
+            {
+              "title": "kvyoj  1 guidelines page no 28",
+              "page": 8,
+              "source": "myscheme_pdfs/kvyoj__1_guidelines_page_no_28.pdf"
+            }
+          ]
+        },
+        {
+          "question": "What specific type of legal entity must my business be incorporated as in order to be considered eligible for the financial assistance offered under this fund?",
+          "matched": true,
+          "retrieved": [
+            {
+              "title": "vcf sc",
+              "page": 1,
+              "source": "myscheme/vcf-sc.md"
+            },
+            {
+              "title": "vcf sc",
+              "page": 1,
+              "source": "myscheme/vcf-sc.md"
+            },
+            {
+              "title": "vcf sc  1 faqs",
+              "page": 2,
+              "source": "myscheme_pdfs/vcf-sc__1_faqs.pdf"
+            },
+            {
+              "title": "avyay napsc hssc",
+              "page": 1,
+              "source": "myscheme/avyay-napsc-hssc.md"
+            },
+            {
+              "title": "avyay napsc hssc",
+              "page": 1,
+              "source": "myscheme/avyay-napsc-hssc.md"
+            }
+          ]
+        },
+        {
+          "question": "If my company is applying for financial assistance exceeding \u20b950,00,000/-, how long must the mandated minimum 51% Scheduled Caste shareholding have been continuously in place?",
+          "matched": true,
+          "retrieved": [
+            {
+              "title": "vcf sc",
+              "page": 1,
+              "source": "myscheme/vcf-sc.md"
+            },
+            {
+              "title": "vcf sc",
+              "page": 1,
+              "source": "myscheme/vcf-sc.md"
+            },
+            {
+              "title": "vcf sc",
+              "page": 1,
+              "source": "myscheme/vcf-sc.md"
+            },
+            {
+              "title": "vcf sc",
+              "page": 1,
+              "source": "myscheme/vcf-sc.md"
+            },
+            {
+              "title": "vcf sc  1 faqs",
+              "page": 4,
+              "source": "myscheme_pdfs/vcf-sc__1_faqs.pdf"
+            }
+          ]
+        },
+        {
+          "question": "What is Khadi Vikas Yojana (KGVY)?",
+          "matched": true,
+          "retrieved": [
+            {
+              "title": "kvyoj",
+              "page": 1,
+              "source": "myscheme/kvyoj.md"
+            },
+            {
+              "title": "kvyoj",
+              "page": 1,
+              "source": "myscheme/kvyoj.md"
+            },
+            {
+              "title": "kvyoj",
+              "page": 1,
+              "source": "myscheme/kvyoj.md"
+            },
+            {
+              "title": "kvyoj  1 guidelines page no 28",
+              "page": 30,
+              "source": "myscheme_pdfs/kvyoj__1_guidelines_page_no_28.pdf"
+            },
+            {
+              "title": "kvyoj",
+              "page": 1,
+              "source": "myscheme/kvyoj.md"
+            }
+          ]
+        },
+        {
+          "question": "What financial assistance is provided under the scheme?",
+          "matched": true,
+          "retrieved": [
+            {
+              "title": "pmay g",
+              "page": 1,
+              "source": "myscheme/pmay-g.md"
+            },
+            {
+              "title": "hmdg",
+              "page": 1,
+              "source": "myscheme/hmdg.md"
+            },
+            {
+              "title": "avyay napsc hssc",
+              "page": 1,
+              "source": "myscheme/avyay-napsc-hssc.md"
+            },
+            {
+              "title": "lws h",
+              "page": 1,
+              "source": "myscheme/lws-h.md"
+            },
+            {
+              "title": "kvyoj",
+              "page": 1,
+              "source": "myscheme/kvyoj.md"
+            }
+          ]
+        },
+        {
+          "question": "What is the maximum loan amount eligible for subsidy?",
+          "matched": true,
+          "retrieved": [
+            {
+              "title": "pmay u  1 guidelines",
+              "page": 37,
+              "source": "myscheme_pdfs/pmay-u__1_guidelines.pdf"
+            },
+            {
+              "title": "faishl",
+              "page": 1,
+              "source": "myscheme/faishl.md"
+            },
+            {
+              "title": "dacssiselosobcebc",
+              "page": 1,
+              "source": "myscheme/dacssiselosobcebc.md"
+            },
+            {
+              "title": "dacssiselosobcebc",
+              "page": 1,
+              "source": "myscheme/dacssiselosobcebc.md"
+            },
+            {
+              "title": "dacssiselosobcebc",
+              "page": 1,
+              "source": "myscheme/dacssiselosobcebc.md"
+            }
+          ]
+        },
+        {
+          "question": "What percentage of interest is reimbursed?",
+          "matched": true,
+          "retrieved": [
+            {
+              "title": "sre randr",
+              "page": 1,
+              "source": "myscheme/sre-randr.md"
+            },
+            {
+              "title": "mfs nmdfc",
+              "page": 1,
+              "source": "myscheme/mfs-nmdfc.md"
+            },
+            {
+              "title": "pmay u  1 guidelines",
+              "page": 38,
+              "source": "myscheme_pdfs/pmay-u__1_guidelines.pdf"
+            },
+            {
+              "title": "faishl",
+              "page": 1,
+              "source": "myscheme/faishl.md"
+            },
+            {
+              "title": "pmay u  1 guidelines",
+              "page": 37,
+              "source": "myscheme_pdfs/pmay-u__1_guidelines.pdf"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "mode": "hybrid_rerank",
+      "k": 5,
+      "answerable": 48,
+      "hits_found": 44,
+      "recall_at_k": 0.9167,
+      "rows": [
+        {
+          "question": "Whether the benefits of the scheme are admissible to only Small & Marginal Farmers' (SMF) families?",
+          "matched": true,
+          "retrieved": [
+            {
+              "title": "pm kisan",
+              "page": 1,
+              "source": "myscheme/pm-kisan.md"
+            },
+            {
+              "title": "sample scheme 2025",
+              "page": 1,
+              "source": "sample_scheme_2025.md"
+            },
+            {
+              "title": "nfsmcss  1 guidelines",
+              "page": 40,
+              "source": "myscheme_pdfs/nfsmcss__1_guidelines.pdf"
+            },
+            {
+              "title": "pm kisan",
+              "page": 1,
+              "source": "myscheme/pm-kisan.md"
+            },
+            {
+              "title": "pm kisan  1 scheme guidelines",
+              "page": 2,
+              "source": "myscheme_pdfs/pm-kisan__1_scheme_guidelines.pdf"
+            }
+          ]
+        },
+        {
+          "question": "Will any individual or farmer family owning more than 2 hectare of cultivable land get any benefit under the scheme?",
+          "matched": true,
+          "retrieved": [
+            {
+              "title": "pm kisan",
+              "page": 1,
+              "source": "myscheme/pm-kisan.md"
+            },
+            {
+              "title": "pm kisan  1 scheme guidelines",
+              "page": 2,
+              "source": "myscheme_pdfs/pm-kisan__1_scheme_guidelines.pdf"
+            },
+            {
+              "title": "pm kisan  1 scheme guidelines",
+              "page": 3,
+              "source": "myscheme_pdfs/pm-kisan__1_scheme_guidelines.pdf"
+            },
+            {
+              "title": "pm kisan",
+              "page": 1,
+              "source": "myscheme/pm-kisan.md"
+            },
+            {
+              "title": "pm kisan",
+              "page": 1,
+              "source": "myscheme/pm-kisan.md"
+            }
+          ]
+        },
+        {
+          "question": "What is the validity period of the Kisan Credit Card?",
+          "matched": true,
+          "retrieved": [
+            {
+              "title": "kcc",
+              "page": 1,
+              "source": "myscheme/kcc.md"
+            },
+            {
+              "title": "kcc",
+              "page": 1,
+              "source": "myscheme/kcc.md"
+            },
+            {
+              "title": "kcc",
+              "page": 1,
+              "source": "myscheme/kcc.md"
+            },
+            {
+              "title": "kcc",
+              "page": 1,
+              "source": "myscheme/kcc.md"
+            },
+            {
+              "title": "kcc",
+              "page": 1,
+              "source": "myscheme/kcc.md"
+            }
+          ]
+        },
+        {
+          "question": "What is the age requirement in order to apply for a Kisan Credit Card ?",
+          "matched": true,
+          "retrieved": [
+            {
+              "title": "kcc",
+              "page": 1,
+              "source": "myscheme/kcc.md"
+            },
+            {
+              "title": "kvyoj",
+              "page": 1,
+              "source": "myscheme/kvyoj.md"
+            },
+            {
+              "title": "kcc",
+              "page": 1,
+              "source": "myscheme/kcc.md"
+            },
+            {
+              "title": "kcc",
+              "page": 1,
+              "source": "myscheme/kcc.md"
+            },
+            {
+              "title": "kcc",
+              "page": 1,
+              "source": "myscheme/kcc.md"
+            }
+          ]
+        },
+        {
+          "question": "Is the entire mission implemented as Centrally Sponsored Scheme (CSS)?",
+          "matched": true,
+          "retrieved": [
+            {
+              "title": "pmay u",
+              "page": 1,
+              "source": "myscheme/pmay-u.md"
+            },
+            {
+              "title": "pmay u  1 guidelines",
+              "page": 10,
+              "source": "myscheme_pdfs/pmay-u__1_guidelines.pdf"
+            },
+            {
+              "title": "pmay u  1 guidelines",
+              "page": 15,
+              "source": "myscheme_pdfs/pmay-u__1_guidelines.pdf"
+            },
+            {
+              "title": "rgsaip  1 guidelines",
+              "page": 1,
+              "source": "myscheme_pdfs/rgsaip__1_guidelines.pdf"
+            },
+            {
+              "title": "pmay u  1 guidelines",
+              "page": 56,
+              "source": "myscheme_pdfs/pmay-u__1_guidelines.pdf"
+            }
+          ]
+        },
+        {
+          "question": "I need to know the technical specifications, construction standards of the houses/slums that will be built under this scheme?",
+          "matched": true,
+          "retrieved": [
+            {
+              "title": "pmay u",
+              "page": 1,
+              "source": "myscheme/pmay-u.md"
+            },
+            {
+              "title": "pmay u  1 guidelines",
+              "page": 21,
+              "source": "myscheme_pdfs/pmay-u__1_guidelines.pdf"
+            },
+            {
+              "title": "pmay u  1 guidelines",
+              "page": 81,
+              "source": "myscheme_pdfs/pmay-u__1_guidelines.pdf"
+            },
+            {
+              "title": "pmay u",
+              "page": 1,
+              "source": "myscheme/pmay-u.md"
+            },
+            {
+              "title": "pmay u  1 guidelines",
+              "page": 20,
+              "source": "myscheme_pdfs/pmay-u__1_guidelines.pdf"
+            }
+          ]
+        },
+        {
+          "question": "What assistance in convergence with MGNREGA is provided under PMAY-G?",
+          "matched": true,
+          "retrieved": [
+            {
+              "title": "pmay g  2 guidelines english",
+              "page": 52,
+              "source": "myscheme_pdfs/pmay-g__2_guidelines_english.pdf"
+            },
+            {
+              "title": "pmay g  2 guidelines english",
+              "page": 17,
+              "source": "myscheme_pdfs/pmay-g__2_guidelines_english.pdf"
+            },
+            {
+              "title": "pmay g",
+              "page": 1,
+              "source": "myscheme/pmay-g.md"
+            },
+            {
+              "title": "pmay g  2 guidelines english",
+              "page": 8,
+              "source": "myscheme_pdfs/pmay-g__2_guidelines_english.pdf"
+            },
+            {
+              "title": "pmay g  2 guidelines english",
+              "page": 6,
+              "source": "myscheme_pdfs/pmay-g__2_guidelines_english.pdf"
+            }
+          ]
+        },
+        {
+          "question": "What assistance in convergence with SBM-G is provided under PMAY-G?",
+          "matched": true,
+          "retrieved": [
+            {
+              "title": "pmay g  2 guidelines english",
+              "page": 17,
+              "source": "myscheme_pdfs/pmay-g__2_guidelines_english.pdf"
+            },
+            {
+              "title": "pmay g  2 guidelines english",
+              "page": 52,
+              "source": "myscheme_pdfs/pmay-g__2_guidelines_english.pdf"
+            },
+            {
+              "title": "pmay g",
+              "page": 1,
+              "source": "myscheme/pmay-g.md"
+            },
+            {
+              "title": "pmay g  2 guidelines english",
+              "page": 8,
+              "source": "myscheme_pdfs/pmay-g__2_guidelines_english.pdf"
+            },
+            {
+              "title": "pmay g  2 guidelines english",
+              "page": 6,
+              "source": "myscheme_pdfs/pmay-g__2_guidelines_english.pdf"
+            }
+          ]
+        },
+        {
+          "question": "Is There Any Provision For Reimbursement of Hospitalization expenses following accident Resulting In Death Or Disablement?",
+          "matched": true,
+          "retrieved": [
+            {
+              "title": "pmsby",
+              "page": 1,
+              "source": "myscheme/pmsby.md"
+            },
+            {
+              "title": "pmsby",
+              "page": 1,
+              "source": "myscheme/pmsby.md"
+            },
+            {
+              "title": "lws h",
+              "page": 1,
+              "source": "myscheme/lws-h.md"
+            },
+            {
+              "title": "pmsby  1 scheme guidelines",
+              "page": 1,
+              "source": "myscheme_pdfs/pmsby__1_scheme_guidelines.pdf"
+            },
+            {
+              "title": "lws h  1 guidelines",
+              "page": 1,
+              "source": "myscheme_pdfs/lws-h__1_guidelines.pdf"
+            }
+          ]
+        },
+        {
+          "question": "Who Can Claim Insurance Benefit In Case Of Death Of The Bank Account Holder Who Gave The Enrolment Form?",
+          "matched": true,
+          "retrieved": [
+            {
+              "title": "pmsby",
+              "page": 1,
+              "source": "myscheme/pmsby.md"
+            },
+            {
+              "title": "pmsby",
+              "page": 1,
+              "source": "myscheme/pmsby.md"
+            },
+            {
+              "title": "pmsby  1 scheme guidelines",
+              "page": 3,
+              "source": "myscheme_pdfs/pmsby__1_scheme_guidelines.pdf"
+            },
+            {
+              "title": "pmsby  1 scheme guidelines",
+              "page": 1,
+              "source": "myscheme_pdfs/pmsby__1_scheme_guidelines.pdf"
+            },
+            {
+              "title": "mi hma nhdp  1 national handloom development programme nhdp",
+              "page": 53,
+              "source": "myscheme_pdfs/mi-hma-nhdp__1_national_handloom_development_programme_nhdp.pdf"
+            }
+          ]
+        },
+        {
+          "question": "What is the nature and size of the loan under the Stand-Up India Scheme?",
+          "matched": true,
+          "retrieved": [
+            {
+              "title": "sui",
+              "page": 1,
+              "source": "myscheme/sui.md"
+            },
+            {
+              "title": "sui",
+              "page": 1,
+              "source": "myscheme/sui.md"
+            },
+            {
+              "title": "sui",
+              "page": 1,
+              "source": "myscheme/sui.md"
+            },
+            {
+              "title": "sui",
+              "page": 1,
+              "source": "myscheme/sui.md"
+            },
+            {
+              "title": "sui",
+              "page": 1,
+              "source": "myscheme/sui.md"
+            }
+          ]
+        },
+        {
+          "question": "How much will be the interest rate for the loan?",
+          "matched": false,
+          "retrieved": [
+            {
+              "title": "mi hma nhdp  1 national handloom development programme nhdp",
+              "page": 47,
+              "source": "myscheme_pdfs/mi-hma-nhdp__1_national_handloom_development_programme_nhdp.pdf"
+            },
+            {
+              "title": "mfs nmdfc",
+              "page": 1,
+              "source": "myscheme/mfs-nmdfc.md"
+            },
+            {
+              "title": "dacssiselosobcebc",
+              "page": 1,
+              "source": "myscheme/dacssiselosobcebc.md"
+            },
+            {
+              "title": "dacssiselosobcebc",
+              "page": 1,
+              "source": "myscheme/dacssiselosobcebc.md"
+            },
+            {
+              "title": "pmay u  1 guidelines",
+              "page": 37,
+              "source": "myscheme_pdfs/pmay-u__1_guidelines.pdf"
+            }
+          ]
+        },
+        {
+          "question": "What happens if I wish to open a store right next to a large private hospital with over one hundred beds, considering there is usually a strict distance rule?",
+          "matched": true,
+          "retrieved": [
+            {
+              "title": "pmbjp",
+              "page": 1,
+              "source": "myscheme/pmbjp.md"
+            },
+            {
+              "title": "pmbjp",
+              "page": 1,
+              "source": "myscheme/pmbjp.md"
+            },
+            {
+              "title": "pmbjp",
+              "page": 1,
+              "source": "myscheme/pmbjp.md"
+            },
+            {
+              "title": "pmbjp  1 guidelines",
+              "page": 5,
+              "source": "myscheme_pdfs/pmbjp__1_guidelines.pdf"
+            },
+            {
+              "title": "pmay u  1 guidelines",
+              "page": 34,
+              "source": "myscheme_pdfs/pmay-u__1_guidelines.pdf"
+            }
+          ]
+        },
+        {
+          "question": "I am looking to lease a commercial property to set up my retail pharmacy business, but I need to know the exact minimum physical dimensions legally required to be eligible.",
+          "matched": true,
+          "retrieved": [
+            {
+              "title": "pmbjp",
+              "page": 1,
+              "source": "myscheme/pmbjp.md"
+            },
+            {
+              "title": "pmbjp",
+              "page": 1,
+              "source": "myscheme/pmbjp.md"
+            },
+            {
+              "title": "pmbjp",
+              "page": 1,
+              "source": "myscheme/pmbjp.md"
+            },
+            {
+              "title": "pmbjp",
+              "page": 1,
+              "source": "myscheme/pmbjp.md"
+            },
+            {
+              "title": "mda fert",
+              "page": 1,
+              "source": "myscheme/mda-fert.md"
+            }
+          ]
+        },
+        {
+          "question": "What is IFA Supplementation?",
+          "matched": true,
+          "retrieved": [
+            {
+              "title": "sag",
+              "page": 1,
+              "source": "myscheme/sag.md"
+            },
+            {
+              "title": "sag  1 guidelines",
+              "page": 41,
+              "source": "myscheme_pdfs/sag__1_guidelines.pdf"
+            },
+            {
+              "title": "sag  1 guidelines",
+              "page": 27,
+              "source": "myscheme_pdfs/sag__1_guidelines.pdf"
+            },
+            {
+              "title": "sag  1 guidelines",
+              "page": 27,
+              "source": "myscheme_pdfs/sag__1_guidelines.pdf"
+            },
+            {
+              "title": "sag  1 guidelines",
+              "page": 15,
+              "source": "myscheme_pdfs/sag__1_guidelines.pdf"
+            }
+          ]
+        },
+        {
+          "question": "When is the general health check-up for adolescent girls organized?",
+          "matched": true,
+          "retrieved": [
+            {
+              "title": "sag",
+              "page": 1,
+              "source": "myscheme/sag.md"
+            },
+            {
+              "title": "sag",
+              "page": 1,
+              "source": "myscheme/sag.md"
+            },
+            {
+              "title": "sag  1 guidelines",
+              "page": 39,
+              "source": "myscheme_pdfs/sag__1_guidelines.pdf"
+            },
+            {
+              "title": "sag  1 guidelines",
+              "page": 41,
+              "source": "myscheme_pdfs/sag__1_guidelines.pdf"
+            },
+            {
+              "title": "sag",
+              "page": 1,
+              "source": "myscheme/sag.md"
+            }
+          ]
+        },
+        {
+          "question": "What is the main objective of the Pre-Matric Scholarship for OBCs?",
+          "matched": true,
+          "retrieved": [
+            {
+              "title": "csspremsobcsi  1 guidelines",
+              "page": 2,
+              "source": "myscheme_pdfs/csspremsobcsi__1_guidelines.pdf"
+            },
+            {
+              "title": "csspremsobcsi",
+              "page": 1,
+              "source": "myscheme/csspremsobcsi.md"
+            },
+            {
+              "title": "csspremsobcsi  1 guidelines",
+              "page": 1,
+              "source": "myscheme_pdfs/csspremsobcsi__1_guidelines.pdf"
+            },
+            {
+              "title": "csspremsobcsi",
+              "page": 1,
+              "source": "myscheme/csspremsobcsi.md"
+            },
+            {
+              "title": "post st  1 guidelines",
+              "page": 2,
+              "source": "myscheme_pdfs/post-st__1_guidelines.pdf"
+            }
+          ]
+        },
+        {
+          "question": "How is the income of the parents or guardians calculated for scholarship eligibility?",
+          "matched": true,
+          "retrieved": [
+            {
+              "title": "csspremsobcsi",
+              "page": 1,
+              "source": "myscheme/csspremsobcsi.md"
+            },
+            {
+              "title": "post st  1 guidelines",
+              "page": 5,
+              "source": "myscheme_pdfs/post-st__1_guidelines.pdf"
+            },
+            {
+              "title": "post st",
+              "page": 1,
+              "source": "myscheme/post-st.md"
+            },
+            {
+              "title": "csspremsobcsi",
+              "page": 1,
+              "source": "myscheme/csspremsobcsi.md"
+            },
+            {
+              "title": "csspremsobcsi  1 guidelines",
+              "page": 3,
+              "source": "myscheme_pdfs/csspremsobcsi__1_guidelines.pdf"
+            }
+          ]
+        },
+        {
+          "question": "By When Shall The Scholarship Become Payable?",
+          "matched": true,
+          "retrieved": [
+            {
+              "title": "csspremsobcsi  1 guidelines",
+              "page": 4,
+              "source": "myscheme_pdfs/csspremsobcsi__1_guidelines.pdf"
+            },
+            {
+              "title": "post st  1 guidelines",
+              "page": 5,
+              "source": "myscheme_pdfs/post-st__1_guidelines.pdf"
+            },
+            {
+              "title": "csspremsobcsi",
+              "page": 1,
+              "source": "myscheme/csspremsobcsi.md"
+            },
+            {
+              "title": "post st  1 guidelines",
+              "page": 12,
+              "source": "myscheme_pdfs/post-st__1_guidelines.pdf"
+            },
+            {
+              "title": "post st  1 guidelines",
+              "page": 11,
+              "source": "myscheme_pdfs/post-st__1_guidelines.pdf"
+            }
+          ]
+        },
+        {
+          "question": "Is There A Validity To The Scheme Benefits?",
+          "matched": true,
+          "retrieved": [
+            {
+              "title": "post st",
+              "page": 1,
+              "source": "myscheme/post-st.md"
+            },
+            {
+              "title": "rgisfm",
+              "page": 1,
+              "source": "myscheme/rgisfm.md"
+            },
+            {
+              "title": "wos b",
+              "page": 1,
+              "source": "myscheme/wos-b.md"
+            },
+            {
+              "title": "pm kisan",
+              "page": 1,
+              "source": "myscheme/pm-kisan.md"
+            },
+            {
+              "title": "sag",
+              "page": 1,
+              "source": "myscheme/sag.md"
+            }
+          ]
+        },
+        {
+          "question": "Whether The Candidate Has To Select \u201cScholarship\u201d Or \u201cIncentive\u201d In The Type Of Scholarship For Applying Under The Scheme?",
+          "matched": true,
+          "retrieved": [
+            {
+              "title": "pg igssgc  2 faqs",
+              "page": 1,
+              "source": "myscheme_pdfs/pg-igssgc__2_faqs.pdf"
+            },
+            {
+              "title": "pg igssgc",
+              "page": 1,
+              "source": "myscheme/pg-igssgc.md"
+            },
+            {
+              "title": "pg igssgc",
+              "page": 1,
+              "source": "myscheme/pg-igssgc.md"
+            },
+            {
+              "title": "pg igssgc",
+              "page": 1,
+              "source": "myscheme/pg-igssgc.md"
+            },
+            {
+              "title": "pg igssgc",
+              "page": 1,
+              "source": "myscheme/pg-igssgc.md"
+            }
+          ]
+        },
+        {
+          "question": "Whether A Girl Child With A Brother In The Family Is Eligible To Be Considered Under The Scheme For Award Of Scholarship?",
+          "matched": true,
+          "retrieved": [
+            {
+              "title": "pg igssgc  2 faqs",
+              "page": 1,
+              "source": "myscheme_pdfs/pg-igssgc__2_faqs.pdf"
+            },
+            {
+              "title": "pg igssgc",
+              "page": 1,
+              "source": "myscheme/pg-igssgc.md"
+            },
+            {
+              "title": "pg igssgc  1 guidelines",
+              "page": 2,
+              "source": "myscheme_pdfs/pg-igssgc__1_guidelines.pdf"
+            },
+            {
+              "title": "pg igssgc",
+              "page": 1,
+              "source": "myscheme/pg-igssgc.md"
+            },
+            {
+              "title": "post st  1 guidelines",
+              "page": 4,
+              "source": "myscheme_pdfs/post-st__1_guidelines.pdf"
+            }
+          ]
+        },
+        {
+          "question": "If my habitation is seeking the installation and operation of a new Anganwadi Centre facility, what is the modified minimum population requirement for its establishment?",
+          "matched": true,
+          "retrieved": [
+            {
+              "title": "pm janman",
+              "page": 1,
+              "source": "myscheme/pm-janman.md"
+            },
+            {
+              "title": "pm janman",
+              "page": 1,
+              "source": "myscheme/pm-janman.md"
+            },
+            {
+              "title": "pm janman",
+              "page": 1,
+              "source": "myscheme/pm-janman.md"
+            },
+            {
+              "title": "sag  1 guidelines",
+              "page": 45,
+              "source": "myscheme_pdfs/sag__1_guidelines.pdf"
+            },
+            {
+              "title": "sag  1 guidelines",
+              "page": 32,
+              "source": "myscheme_pdfs/sag__1_guidelines.pdf"
+            }
+          ]
+        },
+        {
+          "question": "What is the core characteristic I must possess to be considered a target beneficiary for all the infrastructure and welfare improvements offered by this major mission?",
+          "matched": true,
+          "retrieved": [
+            {
+              "title": "pm janman",
+              "page": 1,
+              "source": "myscheme/pm-janman.md"
+            },
+            {
+              "title": "pm vikas  1 guidelines",
+              "page": 25,
+              "source": "myscheme_pdfs/pm-vikas__1_guidelines.pdf"
+            },
+            {
+              "title": "pm vikas  1 guidelines",
+              "page": 15,
+              "source": "myscheme_pdfs/pm-vikas__1_guidelines.pdf"
+            },
+            {
+              "title": "pm janman",
+              "page": 1,
+              "source": "myscheme/pm-janman.md"
+            },
+            {
+              "title": "sag  1 guidelines",
+              "page": 20,
+              "source": "myscheme_pdfs/sag__1_guidelines.pdf"
+            }
+          ]
+        },
+        {
+          "question": "What are the components supported under the scheme?",
+          "matched": true,
+          "retrieved": [
+            {
+              "title": "nfsmcss",
+              "page": 1,
+              "source": "myscheme/nfsmcss.md"
+            },
+            {
+              "title": "pm vikas",
+              "page": 1,
+              "source": "myscheme/pm-vikas.md"
+            },
+            {
+              "title": "pm vikas",
+              "page": 1,
+              "source": "myscheme/pm-vikas.md"
+            },
+            {
+              "title": "kvyoj  1 guidelines page no 28",
+              "page": 23,
+              "source": "myscheme_pdfs/kvyoj__1_guidelines_page_no_28.pdf"
+            },
+            {
+              "title": "kvyoj",
+              "page": 1,
+              "source": "myscheme/kvyoj.md"
+            }
+          ]
+        },
+        {
+          "question": "What are the skills taught under the scheme?",
+          "matched": true,
+          "retrieved": [
+            {
+              "title": "pm vikas",
+              "page": 1,
+              "source": "myscheme/pm-vikas.md"
+            },
+            {
+              "title": "pm vikas",
+              "page": 1,
+              "source": "myscheme/pm-vikas.md"
+            },
+            {
+              "title": "kvyoj  1 guidelines page no 28",
+              "page": 19,
+              "source": "myscheme_pdfs/kvyoj__1_guidelines_page_no_28.pdf"
+            },
+            {
+              "title": "sag",
+              "page": 1,
+              "source": "myscheme/sag.md"
+            },
+            {
+              "title": "sag  1 guidelines",
+              "page": 31,
+              "source": "myscheme_pdfs/sag__1_guidelines.pdf"
+            }
+          ]
+        },
+        {
+          "question": "What is PM POSHAN Scheme?",
+          "matched": true,
+          "retrieved": [
+            {
+              "title": "pm poshan",
+              "page": 1,
+              "source": "myscheme/pm-poshan.md"
+            },
+            {
+              "title": "pm poshan",
+              "page": 1,
+              "source": "myscheme/pm-poshan.md"
+            },
+            {
+              "title": "sag  1 guidelines",
+              "page": 8,
+              "source": "myscheme_pdfs/sag__1_guidelines.pdf"
+            },
+            {
+              "title": "sag  1 guidelines",
+              "page": 8,
+              "source": "myscheme_pdfs/sag__1_guidelines.pdf"
+            },
+            {
+              "title": "pm poshan",
+              "page": 1,
+              "source": "myscheme/pm-poshan.md"
+            }
+          ]
+        },
+        {
+          "question": "Who is eligible to benefit from PM POSHAN?",
+          "matched": true,
+          "retrieved": [
+            {
+              "title": "pm poshan",
+              "page": 1,
+              "source": "myscheme/pm-poshan.md"
+            },
+            {
+              "title": "pm kisan",
+              "page": 1,
+              "source": "myscheme/pm-kisan.md"
+            },
+            {
+              "title": "pm poshan",
+              "page": 1,
+              "source": "myscheme/pm-poshan.md"
+            },
+            {
+              "title": "pm poshan",
+              "page": 1,
+              "source": "myscheme/pm-poshan.md"
+            },
+            {
+              "title": "sag  1 guidelines",
+              "page": 19,
+              "source": "myscheme_pdfs/sag__1_guidelines.pdf"
+            }
+          ]
+        },
+        {
+          "question": "Is there any age criteria for availing scheme benefits?",
+          "matched": true,
+          "retrieved": [
+            {
+              "title": "sag  1 guidelines",
+              "page": 39,
+              "source": "myscheme_pdfs/sag__1_guidelines.pdf"
+            },
+            {
+              "title": "nfsmcss",
+              "page": 1,
+              "source": "myscheme/nfsmcss.md"
+            },
+            {
+              "title": "sag",
+              "page": 1,
+              "source": "myscheme/sag.md"
+            },
+            {
+              "title": "sag  1 guidelines",
+              "page": 19,
+              "source": "myscheme_pdfs/sag__1_guidelines.pdf"
+            },
+            {
+              "title": "sag",
+              "page": 1,
+              "source": "myscheme/sag.md"
+            }
+          ]
+        },
+        {
+          "question": "Is there a preference for certain gender /caste of farmers?",
+          "matched": true,
+          "retrieved": [
+            {
+              "title": "nfsmcss",
+              "page": 1,
+              "source": "myscheme/nfsmcss.md"
+            },
+            {
+              "title": "hsfepqiisaradocscrnpkaos",
+              "page": 1,
+              "source": "myscheme/hsfepqiisaradocscrnpkaos.md"
+            },
+            {
+              "title": "nfsmcss",
+              "page": 1,
+              "source": "myscheme/nfsmcss.md"
+            },
+            {
+              "title": "pm kisan  1 scheme guidelines",
+              "page": 6,
+              "source": "myscheme_pdfs/pm-kisan__1_scheme_guidelines.pdf"
+            },
+            {
+              "title": "nfsmcss  1 guidelines",
+              "page": 184,
+              "source": "myscheme_pdfs/nfsmcss__1_guidelines.pdf"
+            }
+          ]
+        },
+        {
+          "question": "What is the \"RKVY Soil Health and Fertility - Soil Health Card Scheme\"?",
+          "matched": true,
+          "retrieved": [
+            {
+              "title": "rkvyshfshc",
+              "page": 1,
+              "source": "myscheme/rkvyshfshc.md"
+            },
+            {
+              "title": "rkvyshfshc",
+              "page": 1,
+              "source": "myscheme/rkvyshfshc.md"
+            },
+            {
+              "title": "rkvyshfshc",
+              "page": 1,
+              "source": "myscheme/rkvyshfshc.md"
+            },
+            {
+              "title": "nfsmcss  2 amendment",
+              "page": 17,
+              "source": "myscheme_pdfs/nfsmcss__2_amendment.pdf"
+            },
+            {
+              "title": "nfsmcss  1 guidelines",
+              "page": 30,
+              "source": "myscheme_pdfs/nfsmcss__1_guidelines.pdf"
+            }
+          ]
+        },
+        {
+          "question": "Which ministry implements this scheme?",
+          "matched": false,
+          "retrieved": [
+            {
+              "title": "csspremsobcsi  1 guidelines",
+              "page": 7,
+              "source": "myscheme_pdfs/csspremsobcsi__1_guidelines.pdf"
+            },
+            {
+              "title": "dacssiselosobcebc",
+              "page": 1,
+              "source": "myscheme/dacssiselosobcebc.md"
+            },
+            {
+              "title": "nfsmcss  1 guidelines",
+              "page": 183,
+              "source": "myscheme_pdfs/nfsmcss__1_guidelines.pdf"
+            },
+            {
+              "title": "kvyoj  1 guidelines page no 28",
+              "page": 1,
+              "source": "myscheme_pdfs/kvyoj__1_guidelines_page_no_28.pdf"
+            },
+            {
+              "title": "pm janman",
+              "page": 1,
+              "source": "myscheme/pm-janman.md"
+            }
+          ]
+        },
+        {
+          "question": "What is SVAMITVA and what does it stand for?",
+          "matched": true,
+          "retrieved": [
+            {
+              "title": "pmsy",
+              "page": 1,
+              "source": "myscheme/pmsy.md"
+            },
+            {
+              "title": "pmsy  1 booklet",
+              "page": 1,
+              "source": "myscheme_pdfs/pmsy__1_booklet.pdf"
+            },
+            {
+              "title": "pmsy  1 booklet",
+              "page": 4,
+              "source": "myscheme_pdfs/pmsy__1_booklet.pdf"
+            },
+            {
+              "title": "pmsy  1 booklet",
+              "page": 12,
+              "source": "myscheme_pdfs/pmsy__1_booklet.pdf"
+            },
+            {
+              "title": "pmsy  1 booklet",
+              "page": 18,
+              "source": "myscheme_pdfs/pmsy__1_booklet.pdf"
+            }
+          ]
+        },
+        {
+          "question": "When was the Pilot Phase of the SVAMITVA scheme launched?",
+          "matched": true,
+          "retrieved": [
+            {
+              "title": "pmsy  1 booklet",
+              "page": 4,
+              "source": "myscheme_pdfs/pmsy__1_booklet.pdf"
+            },
+            {
+              "title": "pmsy",
+              "page": 1,
+              "source": "myscheme/pmsy.md"
+            },
+            {
+              "title": "pmsy",
+              "page": 1,
+              "source": "myscheme/pmsy.md"
+            },
+            {
+              "title": "pmsy  1 booklet",
+              "page": 2,
+              "source": "myscheme_pdfs/pmsy__1_booklet.pdf"
+            },
+            {
+              "title": "pmsy",
+              "page": 1,
+              "source": "myscheme/pmsy.md"
+            }
+          ]
+        },
+        {
+          "question": "Is there a validity to the scheme benefits?",
+          "matched": false,
+          "retrieved": [
+            {
+              "title": "post st",
+              "page": 1,
+              "source": "myscheme/post-st.md"
+            },
+            {
+              "title": "rgisfm",
+              "page": 1,
+              "source": "myscheme/rgisfm.md"
+            },
+            {
+              "title": "wos b",
+              "page": 1,
+              "source": "myscheme/wos-b.md"
+            },
+            {
+              "title": "pm kisan",
+              "page": 1,
+              "source": "myscheme/pm-kisan.md"
+            },
+            {
+              "title": "sag",
+              "page": 1,
+              "source": "myscheme/sag.md"
+            }
+          ]
+        },
+        {
+          "question": "Are contingencies covered under the research grant?",
+          "matched": true,
+          "retrieved": [
+            {
+              "title": "wos a",
+              "page": 1,
+              "source": "myscheme/wos-a.md"
+            },
+            {
+              "title": "rgisfm  1 guidelines",
+              "page": 2,
+              "source": "myscheme_pdfs/rgisfm__1_guidelines.pdf"
+            },
+            {
+              "title": "rgisfm",
+              "page": 1,
+              "source": "myscheme/rgisfm.md"
+            },
+            {
+              "title": "rgisfm",
+              "page": 1,
+              "source": "myscheme/rgisfm.md"
+            },
+            {
+              "title": "nssfp",
+              "page": 1,
+              "source": "myscheme/nssfp.md"
+            }
+          ]
+        },
+        {
+          "question": "Is there a validity to the scheme benefits?",
+          "matched": true,
+          "retrieved": [
+            {
+              "title": "post st",
+              "page": 1,
+              "source": "myscheme/post-st.md"
+            },
+            {
+              "title": "rgisfm",
+              "page": 1,
+              "source": "myscheme/rgisfm.md"
+            },
+            {
+              "title": "wos b",
+              "page": 1,
+              "source": "myscheme/wos-b.md"
+            },
+            {
+              "title": "pm kisan",
+              "page": 1,
+              "source": "myscheme/pm-kisan.md"
+            },
+            {
+              "title": "sag",
+              "page": 1,
+              "source": "myscheme/sag.md"
+            }
+          ]
+        },
+        {
+          "question": "What would be the mode of payment of the scholarship?",
+          "matched": false,
+          "retrieved": [
+            {
+              "title": "wos a",
+              "page": 1,
+              "source": "myscheme/wos-a.md"
+            },
+            {
+              "title": "pg igssgc  1 guidelines",
+              "page": 4,
+              "source": "myscheme_pdfs/pg-igssgc__1_guidelines.pdf"
+            },
+            {
+              "title": "post st",
+              "page": 1,
+              "source": "myscheme/post-st.md"
+            },
+            {
+              "title": "pg igssgc",
+              "page": 1,
+              "source": "myscheme/pg-igssgc.md"
+            },
+            {
+              "title": "pg igssgc",
+              "page": 1,
+              "source": "myscheme/pg-igssgc.md"
+            }
+          ]
+        },
+        {
+          "question": "What is the maximum allowable financial coverage provided for individuals undergoing minor surgical procedures like hernia, appendectomy, or the treatment of gynaecological diseases?",
+          "matched": true,
+          "retrieved": [
+            {
+              "title": "lws h",
+              "page": 1,
+              "source": "myscheme/lws-h.md"
+            },
+            {
+              "title": "lws h",
+              "page": 1,
+              "source": "myscheme/lws-h.md"
+            },
+            {
+              "title": "lws h",
+              "page": 1,
+              "source": "myscheme/lws-h.md"
+            },
+            {
+              "title": "lws h",
+              "page": 1,
+              "source": "myscheme/lws-h.md"
+            },
+            {
+              "title": "hmdg",
+              "page": 1,
+              "source": "myscheme/hmdg.md"
+            }
+          ]
+        },
+        {
+          "question": "Is it possible for the family members of a recognized unorganised worker to claim financial assistance specifically meant for the purchase of spectacles?",
+          "matched": true,
+          "retrieved": [
+            {
+              "title": "lws h",
+              "page": 1,
+              "source": "myscheme/lws-h.md"
+            },
+            {
+              "title": "lws h",
+              "page": 1,
+              "source": "myscheme/lws-h.md"
+            },
+            {
+              "title": "lws h",
+              "page": 1,
+              "source": "myscheme/lws-h.md"
+            },
+            {
+              "title": "lws h",
+              "page": 1,
+              "source": "myscheme/lws-h.md"
+            },
+            {
+              "title": "lws h",
+              "page": 1,
+              "source": "myscheme/lws-h.md"
+            }
+          ]
+        },
+        {
+          "question": "Who can benefit from the Micro-Finance Scheme?",
+          "matched": true,
+          "retrieved": [
+            {
+              "title": "mfs nmdfc",
+              "page": 1,
+              "source": "myscheme/mfs-nmdfc.md"
+            },
+            {
+              "title": "mfs nmdfc",
+              "page": 1,
+              "source": "myscheme/mfs-nmdfc.md"
+            },
+            {
+              "title": "kvyoj  1 guidelines page no 28",
+              "page": 9,
+              "source": "myscheme_pdfs/kvyoj__1_guidelines_page_no_28.pdf"
+            },
+            {
+              "title": "pm kisan",
+              "page": 1,
+              "source": "myscheme/pm-kisan.md"
+            },
+            {
+              "title": "kvyoj  1 guidelines page no 28",
+              "page": 52,
+              "source": "myscheme_pdfs/kvyoj__1_guidelines_page_no_28.pdf"
+            }
+          ]
+        },
+        {
+          "question": "How much loan can a member or group avail under this scheme?",
+          "matched": true,
+          "retrieved": [
+            {
+              "title": "mfs nmdfc",
+              "page": 1,
+              "source": "myscheme/mfs-nmdfc.md"
+            },
+            {
+              "title": "mfs nmdfc",
+              "page": 1,
+              "source": "myscheme/mfs-nmdfc.md"
+            },
+            {
+              "title": "dacssiselosobcebc",
+              "page": 1,
+              "source": "myscheme/dacssiselosobcebc.md"
+            },
+            {
+              "title": "mi hma nhdp  1 national handloom development programme nhdp",
+              "page": 47,
+              "source": "myscheme_pdfs/mi-hma-nhdp__1_national_handloom_development_programme_nhdp.pdf"
+            },
+            {
+              "title": "kvyoj  1 guidelines page no 28",
+              "page": 8,
+              "source": "myscheme_pdfs/kvyoj__1_guidelines_page_no_28.pdf"
+            }
+          ]
+        },
+        {
+          "question": "What specific type of legal entity must my business be incorporated as in order to be considered eligible for the financial assistance offered under this fund?",
+          "matched": true,
+          "retrieved": [
+            {
+              "title": "vcf sc",
+              "page": 1,
+              "source": "myscheme/vcf-sc.md"
+            },
+            {
+              "title": "avyay napsc hssc",
+              "page": 1,
+              "source": "myscheme/avyay-napsc-hssc.md"
+            },
+            {
+              "title": "vcf sc  1 faqs",
+              "page": 2,
+              "source": "myscheme_pdfs/vcf-sc__1_faqs.pdf"
+            },
+            {
+              "title": "vcf sc",
+              "page": 1,
+              "source": "myscheme/vcf-sc.md"
+            },
+            {
+              "title": "vcf sc",
+              "page": 1,
+              "source": "myscheme/vcf-sc.md"
+            }
+          ]
+        },
+        {
+          "question": "If my company is applying for financial assistance exceeding \u20b950,00,000/-, how long must the mandated minimum 51% Scheduled Caste shareholding have been continuously in place?",
+          "matched": true,
+          "retrieved": [
+            {
+              "title": "vcf sc",
+              "page": 1,
+              "source": "myscheme/vcf-sc.md"
+            },
+            {
+              "title": "vcf sc",
+              "page": 1,
+              "source": "myscheme/vcf-sc.md"
+            },
+            {
+              "title": "vcf sc",
+              "page": 1,
+              "source": "myscheme/vcf-sc.md"
+            },
+            {
+              "title": "vcf sc",
+              "page": 1,
+              "source": "myscheme/vcf-sc.md"
+            },
+            {
+              "title": "vcf sc  1 faqs",
+              "page": 1,
+              "source": "myscheme_pdfs/vcf-sc__1_faqs.pdf"
+            }
+          ]
+        },
+        {
+          "question": "What is Khadi Vikas Yojana (KGVY)?",
+          "matched": true,
+          "retrieved": [
+            {
+              "title": "kvyoj",
+              "page": 1,
+              "source": "myscheme/kvyoj.md"
+            },
+            {
+              "title": "kvyoj",
+              "page": 1,
+              "source": "myscheme/kvyoj.md"
+            },
+            {
+              "title": "kvyoj",
+              "page": 1,
+              "source": "myscheme/kvyoj.md"
+            },
+            {
+              "title": "kvyoj  1 guidelines page no 28",
+              "page": 30,
+              "source": "myscheme_pdfs/kvyoj__1_guidelines_page_no_28.pdf"
+            },
+            {
+              "title": "kvyoj  1 guidelines page no 28",
+              "page": 18,
+              "source": "myscheme_pdfs/kvyoj__1_guidelines_page_no_28.pdf"
+            }
+          ]
+        },
+        {
+          "question": "What financial assistance is provided under the scheme?",
+          "matched": true,
+          "retrieved": [
+            {
+              "title": "avyay napsc hssc",
+              "page": 1,
+              "source": "myscheme/avyay-napsc-hssc.md"
+            },
+            {
+              "title": "hsfepqiisaradocscrnpkaos",
+              "page": 1,
+              "source": "myscheme/hsfepqiisaradocscrnpkaos.md"
+            },
+            {
+              "title": "pmay g",
+              "page": 1,
+              "source": "myscheme/pmay-g.md"
+            },
+            {
+              "title": "pm kisan",
+              "page": 1,
+              "source": "myscheme/pm-kisan.md"
+            },
+            {
+              "title": "kvyoj",
+              "page": 1,
+              "source": "myscheme/kvyoj.md"
+            }
+          ]
+        },
+        {
+          "question": "What is the maximum loan amount eligible for subsidy?",
+          "matched": true,
+          "retrieved": [
+            {
+              "title": "dacssiselosobcebc",
+              "page": 1,
+              "source": "myscheme/dacssiselosobcebc.md"
+            },
+            {
+              "title": "pmay u  1 guidelines",
+              "page": 38,
+              "source": "myscheme_pdfs/pmay-u__1_guidelines.pdf"
+            },
+            {
+              "title": "pmay u  1 guidelines",
+              "page": 66,
+              "source": "myscheme_pdfs/pmay-u__1_guidelines.pdf"
+            },
+            {
+              "title": "gbs",
+              "page": 1,
+              "source": "myscheme/gbs.md"
+            },
+            {
+              "title": "faishl",
+              "page": 1,
+              "source": "myscheme/faishl.md"
+            }
+          ]
+        },
+        {
+          "question": "What percentage of interest is reimbursed?",
+          "matched": true,
+          "retrieved": [
+            {
+              "title": "vcf sc",
+              "page": 1,
+              "source": "myscheme/vcf-sc.md"
+            },
+            {
+              "title": "sre randr",
+              "page": 1,
+              "source": "myscheme/sre-randr.md"
+            },
+            {
+              "title": "faishl",
+              "page": 1,
+              "source": "myscheme/faishl.md"
+            },
+            {
+              "title": "mfs nmdfc",
+              "page": 1,
+              "source": "myscheme/mfs-nmdfc.md"
+            },
+            {
+              "title": "dacssiselosobcebc",
+              "page": 1,
+              "source": "myscheme/dacssiselosobcebc.md"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "generation": {
+    "answerable": 1,
+    "answered": 1,
+    "answerable_refusal_rate": 0.0,
+    "unanswerable": 2,
+    "unanswerable_refusal_rate": 1.0,
+    "faithfulness": 1.0,
+    "citation_accuracy": 1.0,
+    "uncited_answers": 1,
+    "p95_latency_ms": 4389.0,
+    "prompt_tokens": 9634,
+    "completion_tokens": 1292,
+    "estimated_cost_usd": 0.0,
+    "model": "openai/gpt-oss-120b",
+    "errors": 59,
+    "rows": [
+      {
+        "question": "Whether the benefits of the scheme are admissible to only Small & Marginal Farmers' (SMF) families?",
+        "answerable": true,
+        "answer": "No. The PM\u2011Kisan benefits are available to all farmer families regardless of land\u2011holding size, not only to Small &\u202fMarginal Farmers\u202f(SMF) families\u30101\u3011.\u202fInformational only \u2014 verify on the official portal.",
+        "refused": false,
+        "invalid_citations": [],
+        "uncited": true,
+        "faithful": true,
+        "citations_support": true,
+        "latency_ms": 4825.6
+      },
+      {
+        "question": "Will any individual or farmer family owning more than 2 hectare of cultivable land get any benefit under the scheme?",
+        "error": "Error code: 429 - Rate limit reached for model `openai/gpt-oss-120b` in organization `org_01mant0tqaen6afyz3nz2xnbn2` service tier `on_demand` on tokens per day (TPD): Limit 200000, Used 197589, Requested 2842. Please try again in 3m6.191999999s. Need more tokens? Upgrade to Dev Tier today at https:"
+      },
+      {
+        "question": "What is the validity period of the Kisan Credit Card?",
+        "error": "Error code: 429 - Rate limit reached for model `openai/gpt-oss-120b` in organization `org_01mant0tqaen6afyz3nz2xnbn2` service tier `on_demand` on tokens per day (TPD): Limit 200000, Used 197511, Requested 2863. Please try again in 2m41.567999999s. Need more tokens? Upgrade to Dev Tier today at https"
+      },
+      {
+        "question": "What is the age requirement in order to apply for a Kisan Credit Card ?",
+        "error": "Error code: 429 - Rate limit reached for model `openai/gpt-oss-120b` in organization `org_01mant0tqaen6afyz3nz2xnbn2` service tier `on_demand` on tokens per day (TPD): Limit 200000, Used 199897, Requested 2487. Please try again in 17m9.887999999s. Need more tokens? Upgrade to Dev Tier today at https"
+      },
+      {
+        "question": "Is the entire mission implemented as Centrally Sponsored Scheme (CSS)?",
+        "error": "Error code: 429 - Rate limit reached for model `openai/gpt-oss-120b` in organization `org_01mant0tqaen6afyz3nz2xnbn2` service tier `on_demand` on tokens per day (TPD): Limit 200000, Used 199820, Requested 3481. Please try again in 23m46.032s. Need more tokens? Upgrade to Dev Tier today at https://co"
+      },
+      {
+        "question": "I need to know the technical specifications, construction standards of the houses/slums that will be built under this scheme?",
+        "error": "Error code: 429 - Rate limit reached for model `openai/gpt-oss-120b` in organization `org_01mant0tqaen6afyz3nz2xnbn2` service tier `on_demand` on tokens per day (TPD): Limit 200000, Used 199742, Requested 2490. Please try again in 16m4.223999999s. Need more tokens? Upgrade to Dev Tier today at https"
+      },
+      {
+        "question": "What assistance in convergence with MGNREGA is provided under PMAY-G?",
+        "error": "Error code: 429 - Rate limit reached for model `openai/gpt-oss-120b` in organization `org_01mant0tqaen6afyz3nz2xnbn2` service tier `on_demand` on tokens per day (TPD): Limit 200000, Used 199664, Requested 2663. Please try again in 16m45.264s. Need more tokens? Upgrade to Dev Tier today at https://co"
+      },
+      {
+        "question": "What assistance in convergence with SBM-G is provided under PMAY-G?",
+        "error": "Error code: 429 - Rate limit reached for model `openai/gpt-oss-120b` in organization `org_01mant0tqaen6afyz3nz2xnbn2` service tier `on_demand` on tokens per day (TPD): Limit 200000, Used 199586, Requested 2661. Please try again in 16m10.704s. Need more tokens? Upgrade to Dev Tier today at https://co"
+      },
+      {
+        "question": "Is There Any Provision For Reimbursement of Hospitalization expenses following accident Resulting In Death Or Disablement?",
+        "error": "Error code: 429 - Rate limit reached for model `openai/gpt-oss-120b` in organization `org_01mant0tqaen6afyz3nz2xnbn2` service tier `on_demand` on tokens per day (TPD): Limit 200000, Used 199506, Requested 2949. Please try again in 17m40.56s. Need more tokens? Upgrade to Dev Tier today at https://con"
+      },
+      {
+        "question": "Who Can Claim Insurance Benefit In Case Of Death Of The Bank Account Holder Who Gave The Enrolment Form?",
+        "error": "Error code: 429 - Rate limit reached for model `openai/gpt-oss-120b` in organization `org_01mant0tqaen6afyz3nz2xnbn2` service tier `on_demand` on tokens per day (TPD): Limit 200000, Used 199428, Requested 2695. Please try again in 15m17.136s. Need more tokens? Upgrade to Dev Tier today at https://co"
+      },
+      {
+        "question": "What is the nature and size of the loan under the Stand-Up India Scheme?",
+        "error": "Error code: 429 - Rate limit reached for model `openai/gpt-oss-120b` in organization `org_01mant0tqaen6afyz3nz2xnbn2` service tier `on_demand` on tokens per day (TPD): Limit 200000, Used 199331, Requested 2719. Please try again in 14m45.6s. Need more tokens? Upgrade to Dev Tier today at https://cons"
+      },
+      {
+        "question": "How much will be the interest rate for the loan?",
+        "error": "Error code: 429 - Rate limit reached for model `openai/gpt-oss-120b` in organization `org_01mant0tqaen6afyz3nz2xnbn2` service tier `on_demand` on tokens per day (TPD): Limit 200000, Used 199251, Requested 2358. Please try again in 11m35.088s. Need more tokens? Upgrade to Dev Tier today at https://co"
+      },
+      {
+        "question": "What happens if I wish to open a store right next to a large private hospital with over one hundred beds, considering there is usually a strict distance rule?",
+        "error": "Error code: 429 - Rate limit reached for model `openai/gpt-oss-120b` in organization `org_01mant0tqaen6afyz3nz2xnbn2` service tier `on_demand` on tokens per day (TPD): Limit 200000, Used 199167, Requested 3003. Please try again in 15m37.44s. Need more tokens? Upgrade to Dev Tier today at https://con"
+      },
+      {
+        "question": "I am looking to lease a commercial property to set up my retail pharmacy business, but I need to know the exact minimum physical dimensions legally required to be eligible.",
+        "error": "Error code: 429 - Rate limit reached for model `openai/gpt-oss-120b` in organization `org_01mant0tqaen6afyz3nz2xnbn2` service tier `on_demand` on tokens per day (TPD): Limit 200000, Used 199088, Requested 2645. Please try again in 12m28.656s. Need more tokens? Upgrade to Dev Tier today at https://co"
+      },
+      {
+        "question": "What is IFA Supplementation?",
+        "error": "Error code: 429 - Rate limit reached for model `openai/gpt-oss-120b` in organization `org_01mant0tqaen6afyz3nz2xnbn2` service tier `on_demand` on tokens per day (TPD): Limit 200000, Used 199009, Requested 3081. Please try again in 15m2.879999999s. Need more tokens? Upgrade to Dev Tier today at https"
+      },
+      {
+        "question": "When is the general health check-up for adolescent girls organized?",
+        "error": "Error code: 429 - Rate limit reached for model `openai/gpt-oss-120b` in organization `org_01mant0tqaen6afyz3nz2xnbn2` service tier `on_demand` on tokens per day (TPD): Limit 200000, Used 198930, Requested 3120. Please try again in 14m45.6s. Need more tokens? Upgrade to Dev Tier today at https://cons"
+      },
+      {
+        "question": "What is the main objective of the Pre-Matric Scholarship for OBCs?",
+        "error": "Error code: 429 - Rate limit reached for model `openai/gpt-oss-120b` in organization `org_01mant0tqaen6afyz3nz2xnbn2` service tier `on_demand` on tokens per day (TPD): Limit 200000, Used 198852, Requested 2622. Please try again in 10m36.768s. Need more tokens? Upgrade to Dev Tier today at https://co"
+      },
+      {
+        "question": "How is the income of the parents or guardians calculated for scholarship eligibility?",
+        "error": "Error code: 429 - Rate limit reached for model `openai/gpt-oss-120b` in organization `org_01mant0tqaen6afyz3nz2xnbn2` service tier `on_demand` on tokens per day (TPD): Limit 200000, Used 198773, Requested 2889. Please try again in 11m57.983999999s. Need more tokens? Upgrade to Dev Tier today at http"
+      },
+      {
+        "question": "By When Shall The Scholarship Become Payable?",
+        "error": "Error code: 429 - Rate limit reached for model `openai/gpt-oss-120b` in organization `org_01mant0tqaen6afyz3nz2xnbn2` service tier `on_demand` on tokens per day (TPD): Limit 200000, Used 198694, Requested 2796. Please try again in 10m43.68s. Need more tokens? Upgrade to Dev Tier today at https://con"
+      },
+      {
+        "question": "Is There A Validity To The Scheme Benefits?",
+        "error": "Error code: 429 - Rate limit reached for model `openai/gpt-oss-120b` in organization `org_01mant0tqaen6afyz3nz2xnbn2` service tier `on_demand` on tokens per day (TPD): Limit 200000, Used 198615, Requested 3072. Please try again in 12m8.784s. Need more tokens? Upgrade to Dev Tier today at https://con"
+      },
+      {
+        "question": "Whether The Candidate Has To Select \u201cScholarship\u201d Or \u201cIncentive\u201d In The Type Of Scholarship For Applying Under The Scheme?",
+        "error": "Error code: 429 - Rate limit reached for model `openai/gpt-oss-120b` in organization `org_01mant0tqaen6afyz3nz2xnbn2` service tier `on_demand` on tokens per day (TPD): Limit 200000, Used 198536, Requested 2732. Please try again in 9m7.776s. Need more tokens? Upgrade to Dev Tier today at https://cons"
+      },
+      {
+        "question": "Whether A Girl Child With A Brother In The Family Is Eligible To Be Considered Under The Scheme For Award Of Scholarship?",
+        "error": "Error code: 429 - Rate limit reached for model `openai/gpt-oss-120b` in organization `org_01mant0tqaen6afyz3nz2xnbn2` service tier `on_demand` on tokens per day (TPD): Limit 200000, Used 198458, Requested 2898. Please try again in 9m45.791999999s. Need more tokens? Upgrade to Dev Tier today at https"
+      },
+      {
+        "question": "If my habitation is seeking the installation and operation of a new Anganwadi Centre facility, what is the modified minimum population requirement for its establishment?",
+        "error": "Error code: 429 - Rate limit reached for model `openai/gpt-oss-120b` in organization `org_01mant0tqaen6afyz3nz2xnbn2` service tier `on_demand` on tokens per day (TPD): Limit 200000, Used 198380, Requested 3304. Please try again in 12m7.488s. Need more tokens? Upgrade to Dev Tier today at https://con"
+      },
+      {
+        "question": "What is the core characteristic I must possess to be considered a target beneficiary for all the infrastructure and welfare improvements offered by this major mission?",
+        "error": "Error code: 429 - Rate limit reached for model `openai/gpt-oss-120b` in organization `org_01mant0tqaen6afyz3nz2xnbn2` service tier `on_demand` on tokens per day (TPD): Limit 200000, Used 198299, Requested 3100. Please try again in 10m4.368s. Need more tokens? Upgrade to Dev Tier today at https://con"
+      },
+      {
+        "question": "What are the components supported under the scheme?",
+        "error": "Error code: 429 - Rate limit reached for model `openai/gpt-oss-120b` in organization `org_01mant0tqaen6afyz3nz2xnbn2` service tier `on_demand` on tokens per day (TPD): Limit 200000, Used 198221, Requested 2509. Please try again in 5m15.36s. Need more tokens? Upgrade to Dev Tier today at https://cons"
+      },
+      {
+        "question": "What are the skills taught under the scheme?",
+        "error": "Error code: 429 - Rate limit reached for model `openai/gpt-oss-120b` in organization `org_01mant0tqaen6afyz3nz2xnbn2` service tier `on_demand` on tokens per day (TPD): Limit 200000, Used 198143, Requested 2678. Please try again in 5m54.672s. Need more tokens? Upgrade to Dev Tier today at https://con"
+      },
+      {
+        "question": "What is PM POSHAN Scheme?",
+        "error": "Error code: 429 - Rate limit reached for model `openai/gpt-oss-120b` in organization `org_01mant0tqaen6afyz3nz2xnbn2` service tier `on_demand` on tokens per day (TPD): Limit 200000, Used 198063, Requested 2946. Please try again in 7m15.888s. Need more tokens? Upgrade to Dev Tier today at https://con"
+      },
+      {
+        "question": "Who is eligible to benefit from PM POSHAN?",
+        "error": "Error code: 429 - Rate limit reached for model `openai/gpt-oss-120b` in organization `org_01mant0tqaen6afyz3nz2xnbn2` service tier `on_demand` on tokens per day (TPD): Limit 200000, Used 197984, Requested 3202. Please try again in 8m32.352s. Need more tokens? Upgrade to Dev Tier today at https://con"
+      },
+      {
+        "question": "Is there any age criteria for availing scheme benefits?",
+        "error": "Error code: 429 - Rate limit reached for model `openai/gpt-oss-120b` in organization `org_01mant0tqaen6afyz3nz2xnbn2` service tier `on_demand` on tokens per day (TPD): Limit 200000, Used 197904, Requested 3006. Please try again in 6m33.12s. Need more tokens? Upgrade to Dev Tier today at https://cons"
+      },
+      {
+        "question": "Is there a preference for certain gender /caste of farmers?",
+        "error": "Error code: 429 - Rate limit reached for model `openai/gpt-oss-120b` in organization `org_01mant0tqaen6afyz3nz2xnbn2` service tier `on_demand` on tokens per day (TPD): Limit 200000, Used 197824, Requested 3067. Please try again in 6m24.912s. Need more tokens? Upgrade to Dev Tier today at https://con"
+      },
+      {
+        "question": "What is the \"RKVY Soil Health and Fertility - Soil Health Card Scheme\"?",
+        "error": "Error code: 429 - Rate limit reached for model `openai/gpt-oss-120b` in organization `org_01mant0tqaen6afyz3nz2xnbn2` service tier `on_demand` on tokens per day (TPD): Limit 200000, Used 197744, Requested 2919. Please try again in 4m46.416s. Need more tokens? Upgrade to Dev Tier today at https://con"
+      },
+      {
+        "question": "Which ministry implements this scheme?",
+        "error": "Error code: 429 - Rate limit reached for model `openai/gpt-oss-120b` in organization `org_01mant0tqaen6afyz3nz2xnbn2` service tier `on_demand` on tokens per day (TPD): Limit 200000, Used 199356, Requested 1669. Please try again in 7m22.8s. Need more tokens? Upgrade to Dev Tier today at https://conso"
+      },
+      {
+        "question": "What is SVAMITVA and what does it stand for?",
+        "error": "Error code: 429 - Rate limit reached for model `openai/gpt-oss-120b` in organization `org_01mant0tqaen6afyz3nz2xnbn2` service tier `on_demand` on tokens per day (TPD): Limit 200000, Used 199279, Requested 1726. Please try again in 7m14.159999999s. Need more tokens? Upgrade to Dev Tier today at https"
+      },
+      {
+        "question": "When was the Pilot Phase of the SVAMITVA scheme launched?",
+        "error": "Error code: 429 - Rate limit reached for model `openai/gpt-oss-120b` in organization `org_01mant0tqaen6afyz3nz2xnbn2` service tier `on_demand` on tokens per day (TPD): Limit 200000, Used 199203, Requested 2263. Please try again in 10m33.312s. Need more tokens? Upgrade to Dev Tier today at https://co"
+      },
+      {
+        "question": "Is there a validity to the scheme benefits?",
+        "error": "Error code: 429 - Rate limit reached for model `openai/gpt-oss-120b` in organization `org_01mant0tqaen6afyz3nz2xnbn2` service tier `on_demand` on tokens per day (TPD): Limit 200000, Used 199124, Requested 3190. Please try again in 16m39.648s. Need more tokens? Upgrade to Dev Tier today at https://co"
+      },
+      {
+        "question": "Are contingencies covered under the research grant?",
+        "error": "Error code: 429 - Rate limit reached for model `openai/gpt-oss-120b` in organization `org_01mant0tqaen6afyz3nz2xnbn2` service tier `on_demand` on tokens per day (TPD): Limit 200000, Used 199046, Requested 3127. Please try again in 15m38.736s. Need more tokens? Upgrade to Dev Tier today at https://co"
+      },
+      {
+        "question": "Is there a validity to the scheme benefits?",
+        "error": "Error code: 429 - Rate limit reached for model `openai/gpt-oss-120b` in organization `org_01mant0tqaen6afyz3nz2xnbn2` service tier `on_demand` on tokens per day (TPD): Limit 200000, Used 198968, Requested 3190. Please try again in 15m32.256s. Need more tokens? Upgrade to Dev Tier today at https://co"
+      },
+      {
+        "question": "What would be the mode of payment of the scholarship?",
+        "error": "Error code: 429 - Rate limit reached for model `openai/gpt-oss-120b` in organization `org_01mant0tqaen6afyz3nz2xnbn2` service tier `on_demand` on tokens per day (TPD): Limit 200000, Used 198889, Requested 2703. Please try again in 11m27.744s. Need more tokens? Upgrade to Dev Tier today at https://co"
+      },
+      {
+        "question": "What is the maximum allowable financial coverage provided for individuals undergoing minor surgical procedures like hernia, appendectomy, or the treatment of gynaecological diseases?",
+        "error": "Error code: 429 - Rate limit reached for model `openai/gpt-oss-120b` in organization `org_01mant0tqaen6afyz3nz2xnbn2` service tier `on_demand` on tokens per day (TPD): Limit 200000, Used 198810, Requested 3055. Please try again in 13m25.68s. Need more tokens? Upgrade to Dev Tier today at https://con"
+      },
+      {
+        "question": "Is it possible for the family members of a recognized unorganised worker to claim financial assistance specifically meant for the purchase of spectacles?",
+        "error": "Error code: 429 - Rate limit reached for model `openai/gpt-oss-120b` in organization `org_01mant0tqaen6afyz3nz2xnbn2` service tier `on_demand` on tokens per day (TPD): Limit 200000, Used 198731, Requested 2933. Please try again in 11m58.848s. Need more tokens? Upgrade to Dev Tier today at https://co"
+      },
+      {
+        "question": "Who can benefit from the Micro-Finance Scheme?",
+        "error": "Error code: 429 - Rate limit reached for model `openai/gpt-oss-120b` in organization `org_01mant0tqaen6afyz3nz2xnbn2` service tier `on_demand` on tokens per day (TPD): Limit 200000, Used 198653, Requested 2685. Please try again in 9m38.016s. Need more tokens? Upgrade to Dev Tier today at https://con"
+      },
+      {
+        "question": "How much loan can a member or group avail under this scheme?",
+        "error": "Error code: 429 - Rate limit reached for model `openai/gpt-oss-120b` in organization `org_01mant0tqaen6afyz3nz2xnbn2` service tier `on_demand` on tokens per day (TPD): Limit 200000, Used 198575, Requested 2549. Please try again in 8m5.568s. Need more tokens? Upgrade to Dev Tier today at https://cons"
+      },
+      {
+        "question": "What specific type of legal entity must my business be incorporated as in order to be considered eligible for the financial assistance offered under this fund?",
+        "error": "Error code: 429 - Rate limit reached for model `openai/gpt-oss-120b` in organization `org_01mant0tqaen6afyz3nz2xnbn2` service tier `on_demand` on tokens per day (TPD): Limit 200000, Used 198496, Requested 2788. Please try again in 9m14.688s. Need more tokens? Upgrade to Dev Tier today at https://con"
+      },
+      {
+        "question": "If my company is applying for financial assistance exceeding \u20b950,00,000/-, how long must the mandated minimum 51% Scheduled Caste shareholding have been continuously in place?",
+        "error": "Error code: 429 - Rate limit reached for model `openai/gpt-oss-120b` in organization `org_01mant0tqaen6afyz3nz2xnbn2` service tier `on_demand` on tokens per day (TPD): Limit 200000, Used 198418, Requested 2306. Please try again in 5m12.768s. Need more tokens? Upgrade to Dev Tier today at https://con"
+      },
+      {
+        "question": "What is Khadi Vikas Yojana (KGVY)?",
+        "error": "Error code: 429 - Rate limit reached for model `openai/gpt-oss-120b` in organization `org_01mant0tqaen6afyz3nz2xnbn2` service tier `on_demand` on tokens per day (TPD): Limit 200000, Used 198339, Requested 2786. Please try again in 8m6s. Need more tokens? Upgrade to Dev Tier today at https://console."
+      },
+      {
+        "question": "What financial assistance is provided under the scheme?",
+        "error": "Error code: 429 - Rate limit reached for model `openai/gpt-oss-120b` in organization `org_01mant0tqaen6afyz3nz2xnbn2` service tier `on_demand` on tokens per day (TPD): Limit 200000, Used 198261, Requested 2774. Please try again in 7m27.12s. Need more tokens? Upgrade to Dev Tier today at https://cons"
+      },
+      {
+        "question": "What is the maximum loan amount eligible for subsidy?",
+        "error": "Error code: 429 - Rate limit reached for model `openai/gpt-oss-120b` in organization `org_01mant0tqaen6afyz3nz2xnbn2` service tier `on_demand` on tokens per day (TPD): Limit 200000, Used 198184, Requested 2980. Please try again in 8m22.847999999s. Need more tokens? Upgrade to Dev Tier today at https"
+      },
+      {
+        "question": "What percentage of interest is reimbursed?",
+        "error": "Error code: 429 - Rate limit reached for model `openai/gpt-oss-120b` in organization `org_01mant0tqaen6afyz3nz2xnbn2` service tier `on_demand` on tokens per day (TPD): Limit 200000, Used 198105, Requested 2345. Please try again in 3m14.399999999s. Need more tokens? Upgrade to Dev Tier today at https"
+      },
+      {
+        "question": "What is the interest rate for a personal loan under PM-KISAN?",
+        "error": "Error code: 429 - Rate limit reached for model `openai/gpt-oss-120b` in organization `org_01mant0tqaen6afyz3nz2xnbn2` service tier `on_demand` on tokens per day (TPD): Limit 200000, Used 198027, Requested 2530. Please try again in 4m0.624s. Need more tokens? Upgrade to Dev Tier today at https://cons"
+      },
+      {
+        "question": "How do I apply for a Indian passport online?",
+        "error": "Error code: 429 - Rate limit reached for model `openai/gpt-oss-120b` in organization `org_01mant0tqaen6afyz3nz2xnbn2` service tier `on_demand` on tokens per day (TPD): Limit 200000, Used 197949, Requested 2719. Please try again in 4m48.576s. Need more tokens? Upgrade to Dev Tier today at https://con"
+      },
+      {
+        "question": "Which scheme provides free laptops to all engineering students?",
+        "error": "Error code: 429 - Rate limit reached for model `openai/gpt-oss-120b` in organization `org_01mant0tqaen6afyz3nz2xnbn2` service tier `on_demand` on tokens per day (TPD): Limit 200000, Used 197870, Requested 2958. Please try again in 5m57.696s. Need more tokens? Upgrade to Dev Tier today at https://con"
+      },
+      {
+        "question": "What is the capital of Australia?",
+        "error": "Error code: 429 - Rate limit reached for model `openai/gpt-oss-120b` in organization `org_01mant0tqaen6afyz3nz2xnbn2` service tier `on_demand` on tokens per day (TPD): Limit 200000, Used 197793, Requested 2578. Please try again in 2m40.272s. Need more tokens? Upgrade to Dev Tier today at https://con"
+      },
+      {
+        "question": "What is the deadline for filing income tax returns for the current year?",
+        "error": "Error code: 429 - Rate limit reached for model `openai/gpt-oss-120b` in organization `org_01mant0tqaen6afyz3nz2xnbn2` service tier `on_demand` on tokens per day (TPD): Limit 200000, Used 197715, Requested 2517. Please try again in 1m40.224s. Need more tokens? Upgrade to Dev Tier today at https://con"
+      },
+      {
+        "question": "How much pension will I get under the Atal Pension Yojana if I join at age 30?",
+        "error": "Error code: 429 - Rate limit reached for model `openai/gpt-oss-120b` in organization `org_01mant0tqaen6afyz3nz2xnbn2` service tier `on_demand` on tokens per day (TPD): Limit 200000, Used 197637, Requested 2831. Please try again in 3m22.176s. Need more tokens? Upgrade to Dev Tier today at https://con"
+      },
+      {
+        "question": "What is the eligibility for Ayushman Bharat PM-JAY?",
+        "error": "Error code: 429 - Rate limit reached for model `openai/gpt-oss-120b` in organization `org_01mant0tqaen6afyz3nz2xnbn2` service tier `on_demand` on tokens per day (TPD): Limit 200000, Used 197558, Requested 3100. Please try again in 4m44.256s. Need more tokens? Upgrade to Dev Tier today at https://con"
+      },
+      {
+        "question": "How do I book a train ticket on IRCTC?",
+        "error": "Error code: 429 - Rate limit reached for model `openai/gpt-oss-120b` in organization `org_01mant0tqaen6afyz3nz2xnbn2` service tier `on_demand` on tokens per day (TPD): Limit 200000, Used 197480, Requested 3341. Please try again in 5m54.672s. Need more tokens? Upgrade to Dev Tier today at https://con"
+      },
+      {
+        "question": "What is the minimum salary for a software engineer in India?",
+        "error": "Error code: 429 - Rate limit reached for model `openai/gpt-oss-120b` in organization `org_01mant0tqaen6afyz3nz2xnbn2` service tier `on_demand` on tokens per day (TPD): Limit 200000, Used 197396, Requested 3109. Please try again in 3m38.16s. Need more tokens? Upgrade to Dev Tier today at https://cons"
+      },
+      {
+        "question": "What are the benefits of PM Ujjwala Yojana?",
+        "error": "Error code: 429 - Rate limit reached for model `openai/gpt-oss-120b` in organization `org_01mant0tqaen6afyz3nz2xnbn2` service tier `on_demand` on tokens per day (TPD): Limit 200000, Used 197313, Requested 2929. Please try again in 1m44.544s. Need more tokens? Upgrade to Dev Tier today at https://con"
+      },
+      {
+        "question": "Who won the cricket world cup in 2023?",
+        "answerable": false,
+        "answer": "I couldn't find this in the official documents.  \nInformational only \u2014 verify on the official portal.",
+        "refused": true,
+        "invalid_citations": [],
+        "uncited": false,
+        "faithful": null,
+        "citations_support": null,
+        "latency_ms": 3279.8
+      },
+      {
+        "question": "What documents are needed for a driving licence?",
+        "error": "Error code: 429 - Rate limit reached for model `openai/gpt-oss-120b` in organization `org_01mant0tqaen6afyz3nz2xnbn2` service tier `on_demand` on tokens per day (TPD): Limit 200000, Used 198103, Requested 2856. Please try again in 6m54.287999999s. Need more tokens? Upgrade to Dev Tier today at https"
+      },
+      {
+        "question": "What is the weather forecast for tomorrow in Delhi?",
+        "answerable": false,
+        "answer": "I couldn't find this in the official documents.  \nInformational only \u2014 verify on the official portal.",
+        "refused": true,
+        "invalid_citations": [],
+        "uncited": false,
+        "faithful": null,
+        "citations_support": null,
+        "latency_ms": 4389.0
+      },
+      {
+        "question": "How do I link my PAN with Aadhaar?",
+        "error": "Error code: 429 - Rate limit reached for model `openai/gpt-oss-120b` in organization `org_01mant0tqaen6afyz3nz2xnbn2` service tier `on_demand` on tokens per day (TPD): Limit 200000, Used 198470, Requested 2829. Please try again in 9m21.168s. Need more tokens? Upgrade to Dev Tier today at https://con"
+      }
+    ]
+  }
+}
